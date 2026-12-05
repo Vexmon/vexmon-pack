@@ -1,398 +1,1014 @@
 {
-  "modpackVersion": "1.0.14",
+  "modpackVersion": "2.0.0",
   "mods": [
     {
-      "name": "Cobblemon",
-      "filename": "Cobblemon-fabric-1.7.3+1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/kF7CvxTo/Cobblemon-fabric-1.7.3%2B1.21.1.jar",
-      "sha512": "7b5376f5f48177db53790237b6fb25378806972b5d3b756151b4d8f2d3c27238d6b587b77da422bc1780bfd358b4702e74369fd82cef2a35301b4b68a2f13c2e"
-    },
-    {
-      "name": "More Cobblemon Tweaks",
-      "filename": "MoreCobblemonTweaks-fabric-1.3.3.jar",
-      "url": "https://cdn.modrinth.com/data/5KWlJ2HC/versions/1KKV0SvS/MoreCobblemonTweaks-fabric-1.3.3.jar",
-      "sha512": "eae454fd1285412bcc99a83c4caea606e333eedeb1f7fa229bdf12868bf4bc62ea810d4250672731107cb1f6d1b3b81e8ab51d9594e89b44829e9556dffdeedb"
-    },
-    {
-      "name": "Mega Showdown",
-      "filename": "mega_showdown-fabric-1.7.1+1.7.3+1.21.1-hotfix.jar",
-      "url": "https://cdn.modrinth.com/data/SszvX85I/versions/ntjTnLjo/mega_showdown-fabric-1.7.1%2B1.7.3%2B1.21.1-hotfix.jar",
-      "sha512": "46d392bd4a506eefbda4dce87f4b284f4a6737597f13cbf1ae0dfbe5775514b25de10e0e2ee466066c00202f7ef7aace4a610e9a4707e1a7cf8a659c8e01050b"
-    },
-    {
-      "name": "Accessories",
+      "id": "accessories",
+      "name": "accessories",
       "filename": "accessories-fabric-1.1.0-beta.53+1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/jtmvUHXj/versions/Xlt4eWBe/accessories-fabric-1.1.0-beta.53%2B1.21.1.jar",
       "sha512": "0d8baf9e5c3828edcc22fc6e10774e9d7fb94616dae137be3eeb30bea8292ec0148dd2d41ae7753c82714f1d9f163189d07d0f78321f95943c0c048288130e71"
     },
     {
-      "name": "Fabric API",
-      "filename": "fabric-api-0.116.9+1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/yGAe1owa/fabric-api-0.116.9%2B1.21.1.jar",
-      "sha512": "e643876079b950aef9aad3eee8d27046305895e8d0f595f7f95010839adeaa25c55a6dc8624ccfba1201194d6598fcbc11f23a7a553ccefbb8c0ceacf388bb79"
+      "id": "architectury-api",
+      "name": "architectury-api",
+      "filename": "architectury-13.0.11-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/Pzc2FP5K/architectury-13.0.11-fabric.jar",
+      "sha512": "53314eb34890b11ad3c06c6f3ba2d01ae1ca756235ce4f0574e4b0544952a2ab3c628c81b521653d6487d62c5dc3055e06fed6367a3a499bafad909512f0c716"
     },
     {
-      "name": "Fabric Language Kotlin",
-      "filename": "fabric-language-kotlin-1.13.9+kotlin.2.3.10.jar",
-      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/ViT4gucI/fabric-language-kotlin-1.13.9%2Bkotlin.2.3.10.jar",
-      "sha512": "498672ee88cf703685026e74f82a85e30d980c62a1c8cc14744cb73add09a857db8d585b405e19f558ec490613642750eb00e09d8ef5a3c9578bc52b53568d51"
+      "id": "athena-ctm",
+      "name": "athena-ctm",
+      "filename": "athena-fabric-1.21.1-4.0.6.jar",
+      "url": "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/JfyYsWKP/athena-fabric-1.21.1-4.0.6.jar",
+      "sha512": "6fec9964e4ce654f3b0c7fd849e34ce28aaeed15557dc253bbef59c577add7b96fe2fb454ece6183aec8356bcfd8d9c7327f48ced154f48b75c78043dea7eb10"
     },
     {
-      "name": "oωo lib",
-      "filename": "owo-lib-0.12.15.4+1.21.jar",
-      "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/JB1fLQnc/owo-lib-0.12.15.4%2B1.21.jar",
-      "sha512": "b9c79035c912ef043722f2a1f0bc0166e0ca047ea5237a86f23198dea487289e0a0f92a96e46bd683ffc39e4190b95450d13456b14f6280587635b51c9393a1b"
-    },
-    {
-      "name": "Architectury",
-      "filename": "architectury-13.0.8-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/Wto0RchG/architectury-13.0.8-fabric.jar",
-      "sha512": "7a24a0481732c5504b07347d64a2843c10c29e748018af8e5f5844e5ea2f4517433886231025d823f90eb0b0271d1fa9849c27e7b0c81476c73753f79f19302a"
-    },
-    {
-      "name": "Cloth Config",
+      "id": "cloth-config",
+      "name": "cloth-config",
       "filename": "cloth-config-15.0.140-fabric.jar",
       "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/HpMb5wGb/cloth-config-15.0.140-fabric.jar",
       "sha512": "1b3f5db4fc1d481704053db9837d530919374bf7518d7cede607360f0348c04fc6347a3a72ccfef355559e1f4aef0b650cd58e5ee79c73b12ff0fc2746797a00"
     },
     {
-      "name": "YACL",
-      "filename": "yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/o3cDn8Vp/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar",
-      "sha512": "353169f85fa63e73ce9bdd0d4ddce54e3cbc4d71153a93c982f74c68fd93325986663f94fc2f2b10f4427e8b15a0485c608c5587b3840d933204b50ea4cb6d4c"
+      "id": "cobblemon",
+      "name": "cobblemon",
+      "filename": "Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
+      "sha512": "8ba3bc7eb0bb6d52309ca339dfc9fb11adcffebe36d183e0a8df7c8e741edbcbc436c60cc877fd2b42aa224670825cf4f55946676b58ecf0e998f9feae2173c2"
     },
     {
-      "name": "TCDCommons",
-      "filename": "tcdcommons-3.12.7+fabric-1.21.jar",
-      "url": "https://cdn.modrinth.com/data/Eldc1g37/versions/RvXDhazY/tcdcommons-3.12.7%2Bfabric-1.21.jar",
-      "sha512": "e4e40c93c477637974167bb38636b55d142519f3be9cd3d94d1e28f0d86fd1a05b9a34983013339f3f2e8015cceb2a76a731d3d532f81e7b6bae47eee6776576"
+      "id": "cobblemon-battle-extras",
+      "name": "cobblemon-battle-extras",
+      "filename": "cobblemon-battle-extras-fabric-1.13.46.jar",
+      "url": "https://cdn.modrinth.com/data/2iY8VFqL/versions/Gi47nyhi/cobblemon-battle-extras-fabric-1.13.46.jar",
+      "sha512": "d1666cfc90fa299cdefe623eabda471e79907f3cb3bdce03a5d69a44718761ce66404f2a262fcecbfa8599a52552ac4cf39bf59a83853183c23e347d3404cf7c"
     },
     {
-      "name": "Chat Signing Hider",
-      "filename": "chatsigninghider-fabric-1.21.1-1.0.5.jar",
-      "url": "https://cdn.modrinth.com/data/6KrNtW32/versions/57xSUw3y/chatsigninghider-fabric-1.21.1-1.0.5.jar",
-      "sha512": "75fe09d0967b0395ad2987b98ca9c8ca90ae34a771350b5c098768d9f3036a8f2a3088e6ac7ee3f490c6a4c5e833dbb0fc3f0ffb73e170d4ed5b17475914e798"
+      "id": "cobblemon-mega-showdown",
+      "name": "cobblemon-mega-showdown",
+      "filename": "mega_showdown-fabric-1.3.3+1.8.4+1.21.1-release.jar",
+      "url": "https://cdn.modrinth.com/data/SszvX85I/versions/pToIDLtC/mega_showdown-fabric-1.3.3%2B1.8.4%2B1.21.1-release.jar",
+      "sha512": "286db78d509bc6a3501b88e4ccca8beacf22ebe0e44ff9af475a4419819fc67c4d10562572155b80a95b8f8a49ce7fc296fd8194daf1f557d85a8855cf21f7c3"
     },
     {
-      "name": "Continuity",
-      "filename": "continuity-3.0.0+1.21.jar",
-      "url": "https://cdn.modrinth.com/data/1IjD5062/versions/kSPJ4hQv/continuity-3.0.0%2B1.21.jar",
-      "sha512": "3601ddb50f19142c087d32525bc0afcfb5f49a2e7477b6645a98ec191218739fdf3c6ac95cd298e826eb34fc533af43bb0e78c64e51292866ecabade4d14b13a"
+      "id": "cobblemon-pokenav",
+      "name": "cobblemon-pokenav",
+      "filename": "cobblenav-fabric-2.4.2.jar",
+      "url": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/wq3mHFqw/cobblenav-fabric-2.4.2.jar",
+      "sha512": "13429b8fffb07fde6781405d0b8df9b4ed490a2d6b77e61a284753131a22b68b4f236daa56a873f5268d0883f2d2800f82a4f1950357d4d03394ba216424a8bc"
     },
     {
-      "name": "Iris Shaders",
-      "filename": "iris-fabric-1.8.8+mc1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/zsoi0dso/iris-fabric-1.8.8%2Bmc1.21.1.jar",
-      "sha512": "2e6ba2ffa1e1a6799288245a7e0ac68ee8df1d41b98362189df58f535cae34fa9277801e4136633467341b7dae5be0e5c698011b480b3d91b66d3dd4f7567aa6"
+      "id": "creativecore",
+      "name": "creativecore",
+      "filename": "CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/Ise84NW9/CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar",
+      "sha512": "4c5e010d1e13cd82d0db1b606d1e80dd0f4f46fdd1eaccbc46ec1bedb8f0eb3d3e8c73cfefa739a2f08d937845e45b8728c0b48f5ef0b7f3bf2157992af00c0a"
     },
     {
-      "name": "Cobblemon Pokenav",
-      "filename": "cobblenav-fabric-2.2.5.jar",
-      "url": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/VjtSuwwW/cobblenav-fabric-2.2.5.jar",
-      "sha512": "1679a4bd6769b05c68f2d0257eaf663ec505beeb2505461fd4ce29eba844993bdc5452e2cb07ad4d8cd98cb7460015196723a272baf3039641fb205ad1eedfeb"
+      "id": "drippy-loading-screen",
+      "name": "drippy-loading-screen",
+      "filename": "drippyloadingscreen_fabric_3.1.5_MC_1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/v3CYg2V9/versions/7zThwKvH/drippyloadingscreen_fabric_3.1.5_MC_1.21.1.jar",
+      "sha512": "452fea6aaed7e0ae82a805e315121a00a39143867e27ed1a003c9b8fad71a925b792a43fdffafa2ced3618ef1e77fcae1a4abcea5c4fec3128b565148a69e91b"
     },
     {
-      "name": "Cobblemon Battle Extras",
-      "filename": "cobblemon-battle-extras-fabric-1.11.38.jar",
-      "url": "https://cdn.modrinth.com/data/2iY8VFqL/versions/fHJDWjFO/cobblemon-battle-extras-fabric-1.11.38.jar",
-      "sha512": "49db5e5a36adb5fe3e3932530499af3c7c720b082758063f1da50fa7fb90899b38a8ad674dbb3656ea414feb96a304d2e0fe23655dfafc30247315233b35547c"
+      "id": "fabric-api",
+      "name": "fabric-api",
+      "filename": "fabric-api-0.116.19+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+      "sha512": "f63299c1af20f56938b34cfdd800dceb867906cd02c4c9ff05181c5f2bf4b4511febe4e0ff47541ed22684db560974b4de93952c11cc5ea77165a7c614f26b82"
     },
     {
-      "name": "Catch Indicator",
-      "filename": "catchindicator-fabric-1.4.2.jar",
-      "url": "https://cdn.modrinth.com/data/tpTcu2PM/versions/rorykRYS/catchindicator-fabric-1.4.2.jar",
-      "sha512": "494805d20a92624573cf87fec64685a369533eeb57e2a1c1b641394b3d68a4d5aae393df31579c08e78b925996ebf98145a1180be6a86f9ddcd451e0a9a3e1a4"
+      "id": "fabric-language-kotlin",
+      "name": "fabric-language-kotlin",
+      "filename": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+      "sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7"
     },
     {
-      "name": "Cobblemon Catch Rate Display",
-      "filename": "catchrate-display-fabric-2.8.4.jar",
-      "url": "https://cdn.modrinth.com/data/vADO40xp/versions/DaFMk2UO/catchrate-display-fabric-2.8.4.jar",
-      "sha512": "e0754f66dcee63c19a4a8867e7ca9c38f279440a21586a92523483e93db82817e77973ce1984c95cdae7132ab1393c0c4731826205866d9991963e803f06c57b"
+      "id": "fabric-permissions-api",
+      "name": "fabric-permissions-api",
+      "filename": "fabric-permissions-api-0.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/lzVo0Dll/versions/62DUD085/fabric-permissions-api-0.3.1.jar",
+      "sha512": "98f94da37879e66a3db9856481b3f9acdc8be64dd086a3a380e2d17f48f8723c8914c572602a3b76a734ef3b100d037b5e82c2991f13d00759b4c6441d1128b5"
     },
     {
-      "name": "Vexmon Aprijuice Fix",
-      "filename": "vexmon-aprijuice-fix-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexmon-aprijuice-fix-1.0.0.jar",
-      "sha512": "c1736a1e12a96004e7e799f6e2816644c398aad9884d28212b5bb6f920e9ec7644cf1e7526716e7e72114692746a43ce0eca5d81a3847b95b6f20258791100ee"
+      "id": "fancymenu",
+      "name": "fancymenu",
+      "filename": "fancymenu_fabric_3.11.0_MC_1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/90GsNvxZ/fancymenu_fabric_3.11.0_MC_1.21.1.jar",
+      "sha512": "792b6070f28696e0e5253bda5baefaa4be7ac24aaac75feba082f08a69a8692fafb2115d0978bd8d828ebbc57d39f1bb32202d457244ac9fbddbc0c84eecc873"
     },
     {
-      "name": "Mod Menu",
-      "filename": "modmenu-11.0.4.jar",
-      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/v6Xx3fbU/modmenu-11.0.4.jar",
-      "sha512": "45ea8f7e0749bc0eb98900f94486e323f153b199617fa43977b46472e4196ee5a6739f41a1e7f68e270f84a367df5f7f53c2a1f46145ad7d349ede4297895396"
+      "id": "fzzy-config",
+      "name": "fzzy-config",
+      "filename": "fzzy_config-0.7.7+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/zFccjYag/fzzy_config-0.7.7%2B1.21.jar",
+      "sha512": "a194badb7c3ab2f3d3ddbf2b2b101ea086b9d3a494f686ad19ed55622acface8de6568d4077021d4fa3314acf2c9d11df0693e64f2a316307b5c6ae883234e50"
     },
     {
-      "name": "Text Placeholder API",
+      "id": "iceberg",
+      "name": "iceberg",
+      "filename": "Iceberg-1.21.1-fabric-1.3.2.jar",
+      "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/7ITFAyW8/Iceberg-1.21.1-fabric-1.3.2.jar",
+      "sha512": "d781cf25ac6a630477b7b8a016d9762655aff877f39a601ff6d7f44062534a47831ff0d58adcb94d776cbb1b9077993ff29b7a804714892e4e13da0278213684"
+    },
+    {
+      "id": "konkrete",
+      "name": "konkrete",
+      "filename": "konkrete_fabric_1.9.9_MC_1.21.jar",
+      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/Qvrc7DuG/konkrete_fabric_1.9.9_MC_1.21.jar",
+      "sha512": "6d4c65a0a9d51b2b956ba61f926f642e901573c9621289cf7a387996370fcab23c69ee6e698596965e9bd68b86b1e96e44295172a880a979105347719228ecf8"
+    },
+    {
+      "id": "melody",
+      "name": "melody",
+      "filename": "melody_fabric_1.0.10_MC_1.21.jar",
+      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
+      "sha512": "a7e13e66d3d406b26ee7e5394ae84653d1b9a4f1e4151a2f925fb07869576d6a3b419ba5702bd1ff5bad91054a66f5071720e17f85e1579e8e4f83664bc3dc5e"
+    },
+    {
+      "id": "mezzconfig",
+      "name": "mezzconfig",
+      "filename": "mezz_config-1.21.1-fabric-0.7.1.jar",
+      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/kgMiIa84/mezz_config-1.21.1-fabric-0.7.1.jar",
+      "sha512": "bb084c3e290806ec373deee528d68e6fcbf0ed7e226f6a664386ef03bfa47bf3ae4da27e2dd98a1402816174415cb08e2cbc77e20e6c43d0f7bd74d8cca09b60"
+    },
+    {
+      "id": "modmenu",
+      "name": "modmenu",
+      "filename": "modmenu-11.0.5.jar",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar",
+      "sha512": "92e8e96267ff18d320903090f2ad9b32408a218919f5a0d578e232ad774c89d49a34a8271806652be7d6283f24e98432bc4af7f95855e78b843f9100d68696c7"
+    },
+    {
+      "id": "mossylib",
+      "name": "mossylib",
+      "filename": "MossyLib-2.0.0+1.21.1+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ffLDUGbm/versions/ddZny4Lx/MossyLib-2.0.0%2B1.21.1%2Bfabric.jar",
+      "sha512": "388a341409b4296d08c38b72acb32d2371a937c6e486ce7b401682b2c9f11dab6c33be1040d00b3f627af303b11882ced91c2df282908d0e4f368d352a0ab792"
+    },
+    {
+      "id": "owo-lib",
+      "name": "owo-lib",
+      "filename": "owo-lib-0.13.0-alpha.15+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/m3XmDd8j/owo-lib-0.13.0-alpha.15%2B1.21.jar",
+      "sha512": "939299e72209f8e5a4937fbb2290ed63f7bc5caf2677e6d9fbea8be8049d5ad39c1173f0b61abae7cfddcf7cceb9802f7e2d60b9e8a0fdda399fcbad8f0ac5b4"
+    },
+    {
+      "id": "placeholder-api",
+      "name": "placeholder-api",
       "filename": "placeholder-api-2.4.2+1.21.jar",
       "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar",
       "sha512": "fc13d3a5c048dbaab86318edaf8b6c6b46ef9f1d367e8f063d19f5a9b0da66c5ae419d92c8c4608edc89a01eb44d91ffcf017fea73f39b222cbd85e82f70a233"
     },
     {
-      "name": "Cobblemon Journey Mounts",
-      "filename": "cobblemon-journey-mounts-1.7.2.jar",
-      "url": "https://cdn.modrinth.com/data/Vn5WCYr6/versions/RKZyNI1R/cobblemon-journey-mounts-1.7.2.jar",
-      "sha512": "cced2b3ef034e3f57c3e4271b64f5fd776ac7b56329b400018d7ca9b99c5e44c11a76acf2283c2bb3bb1eef40a9be9fb9eb360de0f7e48842689c69fa107005b"
+      "id": "prism-lib",
+      "name": "prism-lib",
+      "filename": "Prism-1.21.1-fabric-1.0.11.jar",
+      "url": "https://cdn.modrinth.com/data/1OE8wbN0/versions/obM5d9Uv/Prism-1.21.1-fabric-1.0.11.jar",
+      "sha512": "e6a3e6b272ea30e0a8f3b383c51651049e5df8a36a7c144fd9a3f2be089813ac7c21805495664f1faa7b456ac99b417cc65690fcf6c08860cd23cd7aba2f04c1"
     },
     {
-      "name": "Ranked Hub",
+      "id": "shatterbyte-lib",
+      "name": "shatterbyte-lib",
+      "filename": "OctoLib-FABRIC-0.6.3.3+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/gzGvSo8t/OctoLib-FABRIC-0.6.3.3%2B1.21.jar",
+      "sha512": "eed150edacd4a8c79aba0823ec460dec6ed43441203639fc7692a414252399ba436539f6fc2a184fc55e3f64cb42434aa6689144074dfb1218c4d16ae13bd0b1"
+    },
+    {
+      "id": "simple-voice-chat",
+      "name": "simple-voice-chat",
+      "filename": "voicechat-fabric-1.21.1-2.6.22.jar",
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/VS5X7jZd/voicechat-fabric-1.21.1-2.6.22.jar",
+      "sha512": "c44e69400ac7349ad6d4699263bde4d87359e03233c31a872eb02542658cfc73a185b46e4361c54cb1ac029a2991bd8eb4d4ea59b1c3e3b43f234087520b325a"
+    },
+    {
+      "id": "yacl",
+      "name": "yacl",
+      "filename": "yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/o3cDn8Vp/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar",
+      "sha512": "353169f85fa63e73ce9bdd0d4ddce54e3cbc4d71153a93c982f74c68fd93325986663f94fc2f2b10f4427e8b15a0485c608c5587b3840d933204b50ea4cb6d4c"
+    },
+    {
+      "id": "yosbr",
+      "name": "yosbr",
+      "filename": "yosbr-0.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/WwbubTsV/versions/KMOzdYko/yosbr-0.1.2.jar",
+      "sha512": "254f2225f6446523aa8c8274e83b31e27f3b2afc8fe4f490fb1b169dd518e10c7993acda5db0ab597474ddf9d69506b5e794242fada1e2f89ed7bf9d412a8f78"
+    },
+    {
+      "name": "pokeclash",
+      "filename": "pokeclash-ui-1.0.0+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/mods/pokeclash-ui-1.0.0%2Bmc1.21.1.jar",
+      "sha512": "bb55b7728f080d669b80d88225ecfe7a86312e914c743dd69510d494417a86bcb458e8013ed6686b6bfcd4f658eb215669f3527462fa75ccc42b670901b1333e"
+    },
+    {
+      "name": "ranked_hub",
       "filename": "ranked_hub-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/ranked_hub-1.0.0.jar",
-      "sha512": "4bcaf626d8a1c2df9d3a4f43866311b7149567583c66c701fce37a5ee2fc864ca662a6102fef33f1f26e26c00e753b5d54a3b4c0ccc2c1f7e26fe327b0dbbf18"
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/mods/ranked_hub-1.0.0.jar",
+      "sha512": "cf991b05172beb382e5fa3282c23bdc1b486f3797c587614eb31777578787d5e43c582c7f19e2fe2f65fd7c43ac35bd25f43457e26633a10542da5dac19dc77d"
+    },
+    {
+      "name": "vexlibs",
+      "filename": "vexlibs-1.2.30+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/mods/vexlibs-1.2.30%2Bmc1.21.1.jar",
+      "sha512": "3a6660e1eaa6403e47deafd81ac80b4b6efcfc6cccf8e409961e00947c287accd520fad6d978cd75e5e6368cb7b9241c9afd5bf28cb947186b695721e2221dce"
     }
   ],
   "optionalMods": [
     {
-      "name": "Sodium",
-      "filename": "sodium-fabric-0.6.13+mc1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/u1OEbNKx/sodium-fabric-0.6.13%2Bmc1.21.1.jar",
-      "sha512": "13032e064c554fc8671573dadb07bc70e6ea2f68706c65c086c4feb1d2f664346a3414cbf9d1367b42b8d063a35e40f2f967ef9af31642e1f0093b852161fe91",
+      "id": "3dskinlayers",
+      "name": "3dskinlayers",
+      "filename": "skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/U5tvqtlF/skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
+      "sha512": "f7f6256b0d0636fac6d87ff7d06d0fa033348db23b4d1dd3b3671224ec90a28f51718226f993b44e9f02394f5b8f636199c47a0ccc9c4cdfb05fade1c1b8cbf6",
       "enabledByDefault": true,
-      "description": "Ottimizzazione rendering",
-      "category": "Performance"
+      "description": "Skin con layer 3D"
     },
     {
-      "name": "Lithium",
-      "filename": "lithium-fabric-0.15.3+mc1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/XQJtuOTA/lithium-fabric-0.15.3%2Bmc1.21.1.jar",
-      "sha512": "8c576d519121b0c2521101d2209eccd85d560b097fcb847aa54c51cd0d3f3947676f01c8d99913f514487c8e0972a1cf5f3da0c9ef0ec9bacdf2baeb4eb7d1a7",
+      "id": "ambientsounds",
+      "name": "ambientsounds",
+      "filename": "AmbientSounds_FABRIC_v6.3.11_mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/fM515JnW/versions/54u7eI2t/AmbientSounds_FABRIC_v6.3.11_mc1.21.1.jar",
+      "sha512": "fa82b8d228bdc574400bcfa4359a4bfa21737e8612b0ece3e59fa2bf99ef3ead1901ba25d66c43069c1b662fcedcd9f622a12600b0f65ee03b391250ec9a51c9",
       "enabledByDefault": true,
-      "description": "Ottimizzazione server-side e tick",
-      "category": "Performance"
+      "description": "Suoni ambientali"
     },
     {
-      "name": "ImmediatelyFast",
-      "filename": "ImmediatelyFast-Fabric-1.6.10+1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/yHztKxR5/ImmediatelyFast-Fabric-1.6.10%2B1.21.1.jar",
-      "sha512": "7117aa1b27dd1d463707d4089aa52cc09619f32744bc33363b3515b705d9ce5039fd69190092d119552b73db30ad365dffc29f84f0af505d580cc5593d88e075",
-      "enabledByDefault": true,
-      "description": "Ottimizzazione rendering immediata",
-      "category": "Performance"
-    },
-    {
-      "name": "FerriteCore",
-      "filename": "ferritecore-7.0.3-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar",
-      "sha512": "3ad31620fac4ff44327dc7dedbe162b2d978f3f246dc16255a6e400ce9592a0d326fe36a626f3c1bf30a11f813093cbb4dcc107af039cff724d0cdf648541fdf",
-      "enabledByDefault": true,
-      "description": "Riduzione uso memoria RAM",
-      "category": "Performance"
-    },
-    {
-      "name": "Entity Culling",
-      "filename": "entityculling-fabric-1.9.5-mc1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/xcyXBGgI/entityculling-fabric-1.9.5-mc1.21.1.jar",
-      "sha512": "2a980756192abb8f7841e61017d77b16824752d349348976ba890779a8f556b4a0edb7b392bc5a29b29975342b6b18d8cfde888ae670532ce2418e5943f2009c",
-      "enabledByDefault": true,
-      "description": "Non renderizza entità fuori dalla visuale",
-      "category": "Performance"
-    },
-    {
-      "name": "Zoomify",
-      "filename": "zoomify-2.15.2+1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/6jrMC48Z/zoomify-2.15.2%2B1.21.1.jar",
-      "sha512": "ce8db36e77f089f091986b6e8bea1c33433bbcffc7a47fa18d04dea5ecd4910286943600a85b4773fdf4ed5405f52f3c0dc08fea8b1551d7725a26e1f6ef2879",
-      "enabledByDefault": true,
-      "description": "Zoom personalizzabile",
-      "category": "Utility"
-    },
-    {
-      "name": "Visuality",
-      "filename": "visuality-0.7.7+1.21.jar",
-      "url": "https://cdn.modrinth.com/data/rI0hvYcd/versions/dhKbgdIb/visuality-0.7.7%2B1.21.jar",
-      "sha512": "793f7164f9caf1b8e2b6b2f9f1327c40179b633217702bf79e16930cc5c548e44e6f0cac4628963fcc9e65cc9d63c4493678840242017c33be92a0e94c880f51",
-      "enabledByDefault": true,
-      "description": "Particelle estetiche aggiuntive",
-      "category": "Qualità visiva"
-    },
-    {
-      "name": "Skin Layers 3D",
-      "filename": "skinlayers3d-fabric-1.10.2-mc1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/TYPf51DB/skinlayers3d-fabric-1.10.2-mc1.21.1.jar",
-      "sha512": "404cc478291b663b40b9153fe561012b2a987f4f6ed2639c13c81c5184922c5f664d9f71694b96c2a330b4f81aeb6bd4c5700975e41f42f83f445f03dfcfd9d7",
-      "enabledByDefault": true,
-      "description": "Skin con layer 3D",
-      "category": "Qualità visiva"
-    },
-    {
-      "name": "Xaero's Minimap",
-      "filename": "xaerominimap-fabric-1.21.1-25.3.12.jar",
-      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/Y6UMYlPY/xaerominimap-fabric-1.21.1-25.3.12.jar",
-      "sha512": "4415f946e23c2dd3cf60ba2821b494666cf8395727a1013f9e7d92ff811a07ae75cf15a133742898f7b488f83e62c33bf0446906e8379f4a2c9d68980c4f8620",
-      "enabledByDefault": true,
-      "description": "Minimappa in-game",
-      "category": "Mappe"
-    },
-    {
-      "name": "Xaero's World Map",
-      "filename": "xaeroworldmap-fabric-1.21.1-1.40.16.jar",
-      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/HvYNIyXh/xaeroworldmap-fabric-1.21.1-1.40.16.jar",
-      "sha512": "0bba1582ccb600ffd10fdc05bb5ca55800be667a1bc413216f217d2fdbce232b61e693684e2b41ab965c54c444e8d3a8cb64ed97dd5d832fc1e5c475913674e5",
-      "enabledByDefault": true,
-      "description": "Mappa del mondo a schermo intero",
-      "category": "Mappe"
-    },
-    {
-      "name": "Better Stats",
-      "filename": "betterstats-3.13.9+fabric-1.21.jar",
-      "url": "https://cdn.modrinth.com/data/n6PXGAoM/versions/YDvjPyKn/betterstats-3.13.9%2Bfabric-1.21.jar",
-      "sha512": "30b4088c73181077358ec8f5ea0da6021711e408c9022df8c163171f52d48d3dff125886ead03929cd553f9d18aa8da16cb599e26da3e6ff1fb2e6828ddbff62",
-      "enabledByDefault": true,
-      "description": "Schermata statistiche migliorata",
-      "category": "Utility"
-    },
-    {
-      "name": "Shulker Box Tooltip",
-      "filename": "shulkerboxtooltip-fabric-5.1.8+1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/nGPvABlf/shulkerboxtooltip-fabric-5.1.8%2B1.21.1.jar",
-      "sha512": "b0b79aae60a2f88ac88ceb7bf114f7e1ce7701586da6b1acbd9d6f4e1d11d71dcc68e20e5f5cf5840832eabcb614f710a621bbe806eee9effeb9d778e122f1a4",
-      "enabledByDefault": true,
-      "description": "Anteprima contenuto shulker box",
-      "category": "Utility"
-    },
-    {
-      "name": "Appleskin",
+      "id": "appleskin",
+      "name": "appleskin",
       "filename": "appleskin-fabric-mc1.21-3.0.6.jar",
       "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/b5ZiCjAr/appleskin-fabric-mc1.21-3.0.6.jar",
       "sha512": "accbb36b863bdeaaeb001f7552534f3bdf0f27556795cf8e813f9b32e7732450ec5133da5e0ec9b92dc22588c48ffb61577c375f596dc351f15c15ce6a6f4228",
       "enabledByDefault": true,
-      "description": "Mostra valori fame e saturazione del cibo",
-      "category": "Utility"
+      "description": "Valori di fame e saturazione"
     },
     {
-      "name": "Tooltip Scroll",
+      "id": "badoptimizations",
+      "name": "badoptimizations",
+      "filename": "BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/vMfAKInY/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "sha512": "f11583b69e1749893d234f48a3ef29791f87f106b484241f8ef512dc2d93e85234950f93d281b427bcfeb1de7edd5d3122eac3e6de8a64682b45283f510de904",
+      "enabledByDefault": true,
+      "description": "Micro-ottimizzazioni client"
+    },
+    {
+      "id": "bobby",
+      "name": "bobby",
+      "filename": "bobby-5.2.4.1+mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/M08ruV16/versions/a8r0n94h/bobby-5.2.4.1%2Bmc1.21.jar",
+      "sha512": "06486e0510f8488223233017adeb976355a8793350cb682f3d026c7fa3884a44545697c81c1a65baad8edc0135662f73176a452ec6e577457bfbc5be4ed85c8b",
+      "enabledByDefault": true,
+      "description": "Tiene i chunk già visti: più distanza visiva"
+    },
+    {
+      "id": "borderless-fullscreen",
+      "name": "borderless-fullscreen",
+      "filename": "BorderlessFullscreen-v2.4.1-mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/UIexcMP1/versions/a7RyAE2L/BorderlessFullscreen-v2.4.1-mc1.21.1.jar",
+      "sha512": "e0e41bbc246e8ff35165ab29e73fcd48245cd625da9f64a36a1871c412bc3a963ba6320ed427b8170c16a3ec8a9cc1ae6d5f1527d26ce17922ccd2833fa22643",
+      "enabledByDefault": true,
+      "description": "Schermo intero senza scatti con Alt+Tab"
+    },
+    {
+      "id": "catch-rate-display",
+      "name": "catch-rate-display",
+      "filename": "catchrate-display-fabric-2.12.11.jar",
+      "url": "https://cdn.modrinth.com/data/vADO40xp/versions/kwuGXtUq/catchrate-display-fabric-2.12.11.jar",
+      "sha512": "95de04261fe9eef36568c979a5ac1e0e5a8c304ca6bd33c952c32673d5f4515d3fefe5edeeb102348d202b956ae819a3822ec53f759fd3afbe34c890a2ba7b1d",
+      "enabledByDefault": true,
+      "description": "Probabilità di cattura"
+    },
+    {
+      "id": "chat-heads",
+      "name": "chat-heads",
+      "filename": "chat_heads-0.15.7-fabric-1.21.jar",
+      "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/5t3tM2L3/chat_heads-0.15.7-fabric-1.21.jar",
+      "sha512": "2d34ad4031fcf9f8cef8e88d3a69ed2c2d8e0ad32c5571f551e82f045a17c20ed896771c9cd731c8183a4a9134141172a4db733684adfb35e789237d30fec0a9",
+      "enabledByDefault": true,
+      "description": "Teste dei giocatori in chat"
+    },
+    {
+      "id": "chat-signing-hider",
+      "name": "chat-signing-hider",
+      "filename": "chatsigninghider-fabric-1.21.1-1.0.5.jar",
+      "url": "https://cdn.modrinth.com/data/6KrNtW32/versions/57xSUw3y/chatsigninghider-fabric-1.21.1-1.0.5.jar",
+      "sha512": "75fe09d0967b0395ad2987b98ca9c8ca90ae34a771350b5c098768d9f3036a8f2a3088e6ac7ee3f490c6a4c5e833dbb0fc3f0ffb73e170d4ed5b17475914e798",
+      "enabledByDefault": true,
+      "description": "Nasconde gli avvisi di firma della chat"
+    },
+    {
+      "id": "chatanimation",
+      "name": "chatanimation",
+      "filename": "chatanimation-fabric-1.3.5+mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/D92QJNCC/chatanimation-fabric-1.3.5%2Bmc1.21.jar",
+      "sha512": "59fa5401637189df6a16d8bf3f63dc11c58a10ebc7b800641dd749fae4b1bbab2ab13ad314ed7c834d7226ae8b566e327fae3d2a53f7670d6555d65d63c27147",
+      "enabledByDefault": true,
+      "description": "Chat animata"
+    },
+    {
+      "id": "continuity",
+      "name": "continuity",
+      "filename": "continuity-3.0.0+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/1IjD5062/versions/kSPJ4hQv/continuity-3.0.0%2B1.21.jar",
+      "sha512": "3601ddb50f19142c087d32525bc0afcfb5f49a2e7477b6645a98ec191218739fdf3c6ac95cd298e826eb34fc533af43bb0e78c64e51292866ecabade4d14b13a",
+      "enabledByDefault": true,
+      "description": "Texture connesse"
+    },
+    {
+      "id": "dynamic-fps",
+      "name": "dynamic-fps",
+      "filename": "dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/GBH14HiF/dynamic-fps-3.11.4%2Bminecraft-1.21.0-fabric.jar",
+      "sha512": "42c7043517889274f2932f257a78d0a67c22f2bebb1385ab4d0ba7936da2163e907d63f22bfeed5126342b568ddf4d7bc576ab6e76401a07d20a4978ba61bf20",
+      "enabledByDefault": true,
+      "description": "Meno FPS con la finestra in secondo piano"
+    },
+    {
+      "id": "entity-model-features",
+      "name": "entity-model-features",
+      "filename": "entity_model_features-3.3.15-1.21-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/bkfKyHa9/entity_model_features-3.3.15-1.21-fabric.jar",
+      "sha512": "aea286f7aef470fef77468d97682cab8c9d0136ca419b7ee2bbea395301f8a95c4e73405b6ae66aaa042efabb72c2b658eec7b39c342966619c476793bf396a3",
+      "enabledByDefault": true,
+      "description": "Modelli animati delle entità"
+    },
+    {
+      "id": "entityculling",
+      "name": "entityculling",
+      "filename": "entityculling-fabric-1.12.2-mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/sbniofKw/entityculling-fabric-1.12.2-mc1.21.1.jar",
+      "sha512": "e88dea7a28acf99b4b7204a5858bf242449e2d614ccbc999a529cc3ba0b3e43c0d0774348ca92d3a1cbb528af8fa7b55f16410013966e02a9b56b82002a37179",
+      "enabledByDefault": true,
+      "description": "Non disegna entità nascoste"
+    },
+    {
+      "id": "entitytexturefeatures",
+      "name": "entitytexturefeatures",
+      "filename": "entity_texture_features-7.2.8-1.21-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/iC7wxIMr/entity_texture_features-7.2.8-1.21-fabric.jar",
+      "sha512": "38b197dcdfc2627da9054deae7d5f0837cc90a20b9a0e6e3f762917bbb86745b366dbc3cfb775ff0849379eea559fbe1dc3c606d223eb72a0cb77f3e7e696613",
+      "enabledByDefault": true,
+      "description": "Texture animate delle entità"
+    },
+    {
+      "id": "fallingleaves",
+      "name": "fallingleaves",
+      "filename": "fallingleaves-1.17.1+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/WhbRG4iK/versions/Y0zS16Bk/fallingleaves-1.17.1%2B1.21.1.jar",
+      "sha512": "a2e89d23f25fc7387f68e1055325367fd8a01d4267ea5f2612edd83b09948bd74cdc670e1397dcbcb91f2b599d46ece4f51c076fd0c364920228df0862f6acab",
+      "enabledByDefault": true,
+      "description": "Foglie che cadono"
+    },
+    {
+      "id": "fast-ip-ping",
+      "name": "fast-ip-ping",
+      "filename": "fast-ip-ping-v1.0.12-mc1.21.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/CiB6psvm/fast-ip-ping-v1.0.12-mc1.21.1-fabric.jar",
+      "sha512": "05eaa8269bf71ae62c05ace92dde1e42105c96dadb0962d24c7399d3e4e001e28fbc5b2a3441384af1c9fd2a9e43c1b110c3c1942d5c7ae8434e6c38ff222e02",
+      "enabledByDefault": true,
+      "description": "Ping del server più veloce"
+    },
+    {
+      "id": "ferrite-core",
+      "name": "ferrite-core",
+      "filename": "ferritecore-7.0.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar",
+      "sha512": "3ad31620fac4ff44327dc7dedbe162b2d978f3f246dc16255a6e400ce9592a0d326fe36a626f3c1bf30a11f813093cbb4dcc107af039cff724d0cdf648541fdf",
+      "enabledByDefault": true,
+      "description": "Meno RAM"
+    },
+    {
+      "id": "immediatelyfast",
+      "name": "immediatelyfast",
+      "filename": "ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/aLnBqxFW/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar",
+      "sha512": "d4ac2d574d80000cd59b0b362706a6f86778bfc717748dca854f05ee8d09ce158738488e58c6b8ee05d5e54017f05b6c66c3bcaa3fa357d38cbfd75893dda9f4",
+      "enabledByDefault": true,
+      "description": "Ottimizzazione rendering immediata"
+    },
+    {
+      "id": "immersive-ui",
+      "name": "immersive-ui",
+      "filename": "ImmersiveUI-FABRIC-0.3.3+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/9wv7LuMc/versions/1Qx4v8mx/ImmersiveUI-FABRIC-0.3.3%2B1.21.1.jar",
+      "sha512": "0e422c41649b020a63591b5935dbdf3c22a4e7c4bf0d7b173f5d8f7a33fa3884a398f9838f84bce1d96f6081825c8e49afdbabcfe8909bc5349c81b21c9d08ff",
+      "enabledByDefault": true,
+      "description": "Interfacce animate"
+    },
+    {
+      "id": "inventory-particles",
+      "name": "inventory-particles",
+      "filename": "InventoryParticles-4.0.0+1.21.1+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/XYnKrsxH/versions/jvaHPqAa/InventoryParticles-4.0.0%2B1.21.1%2Bfabric.jar",
+      "sha512": "51b0c07e29bf20ea2ff5c77c8372497b81ffe5184363d6471bf8036e85645f12a7eb7990131c1e0122150dfb934e54f10c9ce6caaf92ed9e054bdad550e2ac70",
+      "enabledByDefault": true,
+      "description": "Particelle nell'inventario"
+    },
+    {
+      "id": "iris",
+      "name": "iris",
+      "filename": "iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/bAo1Qhte/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "sha512": "a7fbb629793c52f0be8b049f787cb598879239b1ad8e1de62e103c8b9efff140e3232b93ef1f14e505d262897d8cf9505b1126396429ad4056bff969c8674e52",
+      "enabledByDefault": true,
+      "description": "Shader"
+    },
+    {
+      "id": "item-borders",
+      "name": "item-borders",
+      "filename": "ItemBorders-1.21-fabric-1.2.5.jar",
+      "url": "https://cdn.modrinth.com/data/b1fMg6sH/versions/yZWXg0WM/ItemBorders-1.21-fabric-1.2.5.jar",
+      "sha512": "e34801c50c8bfb15987d2283524882f661cb30178e17d63ed941f363b240ba4dcf5bdccd1cc0e32b470803aadf670ef74bd4e3b1bf412bbdb32adbdc012213e9",
+      "enabledByDefault": true,
+      "description": "Bordi colorati per rarità"
+    },
+    {
+      "id": "jade",
+      "name": "jade",
+      "filename": "Jade-1.21.1-Fabric-15.10.6.jar",
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/adpNvTZS/Jade-1.21.1-Fabric-15.10.6.jar",
+      "sha512": "fbae1c796368a09c579dd780a1d510fa5ab73f0eca370ddbfe0a9e6ca162e1b806261577306a259773f309dc4938a839b2065c5eef98b2810855c241addf17f5",
+      "enabledByDefault": true,
+      "description": "Mostra cosa stai guardando"
+    },
+    {
+      "id": "jade-addons-fabric",
+      "name": "jade-addons-fabric",
+      "filename": "JadeAddons-1.21.1-Fabric-6.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/fThnVRli/versions/xtWiiv5X/JadeAddons-1.21.1-Fabric-6.0.3.jar",
+      "sha512": "93aeb1e4f329e725740edccd2638902fe932ef973dd64dbca60d981756d04d4e8affd93f015caa264e344d13d09029ddcb277df9875b6dc8dc6171330441593c",
+      "enabledByDefault": true,
+      "description": "Informazioni extra per Jade"
+    },
+    {
+      "id": "jei",
+      "name": "jei",
+      "filename": "jei-1.21.1-fabric-19.64.0.455.jar",
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/f27XokoP/jei-1.21.1-fabric-19.64.0.455.jar",
+      "sha512": "50ea711837fd987bbab92e5161a668d424225aa969da605f6b97c0bb2846635dcb9592e240eab315146a61ced219a322b996aa4e0dd923d1b8c46f600b91813f",
+      "enabledByDefault": true,
+      "description": "Ricette e usi degli oggetti"
+    },
+    {
+      "id": "krypton",
+      "name": "krypton",
+      "filename": "krypton-0.2.8.jar",
+      "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/Acz3ttTp/krypton-0.2.8.jar",
+      "sha512": "5f8cf96c79bfd4d893f1d70da582e62026bed36af49a7fa7b1e00fb6efb28d9ad6a1eec147020496b4fe38693d33fe6bfcd1eebbd93475612ee44290c2483784",
+      "enabledByDefault": true,
+      "description": "Rete più leggera"
+    },
+    {
+      "id": "language-reload",
+      "name": "language-reload",
+      "filename": "language-reload-1.7.6+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/lLMGPiZe/language-reload-1.7.6%2B1.21.1.jar",
+      "sha512": "39dfb0490a26baea1f79e0e86116f89ff85213df1e528c2727ea84c64f6e6b889817089d5faa4b15a4648393787ec5305b96eed29ce506d9129aa4b7a50b66b1",
+      "enabledByDefault": true,
+      "description": "Cambio lingua istantaneo"
+    },
+    {
+      "id": "lithium",
+      "name": "lithium",
+      "filename": "lithium-fabric-0.15.4+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/N08Z8wog/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
+      "sha512": "182064b00e6315e2255b857eaab8eb759e6b042ebd4cc8b855ff0d93f875a5a7188fac49f878d7b29d4ef7e6b6341190ad7f6f6f39f4a6d2c62003468b08e4c6",
+      "enabledByDefault": true,
+      "description": "Ottimizzazione tick"
+    },
+    {
+      "id": "modernfix",
+      "name": "modernfix",
+      "filename": "modernfix-fabric-5.25.1+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/NnNX8LBn/modernfix-fabric-5.25.1%2Bmc1.21.1.jar",
+      "sha512": "dc67d6e023e1fcdeaf7837917c477cba212c611dfc2463c6ea021319c644087c79b477e0ea8194e113ddd7332fd5c6d82baa47c291eaac7f4a86252507b4e19f",
+      "enabledByDefault": true,
+      "description": "Avvio più veloce, meno RAM"
+    },
+    {
+      "id": "more-cobblemon-tweaks",
+      "name": "more-cobblemon-tweaks",
+      "filename": "MoreCobblemonTweaks-fabric-1.3.6.jar",
+      "url": "https://cdn.modrinth.com/data/5KWlJ2HC/versions/g4m18yE2/MoreCobblemonTweaks-fabric-1.3.6.jar",
+      "sha512": "d99fe98b741ed209d2537c44c69fefd888490859e71f2ea57e3b170803d3d8e5716f904f3f7024f1f6e8fd95f82fcac42f6c97a63fb6047f500ae1447c1f692b",
+      "enabledByDefault": true,
+      "description": "Migliorie GUI Cobblemon"
+    },
+    {
+      "id": "moreculling",
+      "name": "moreculling",
+      "filename": "moreculling-fabric-1.21.1-1.0.11.jar",
+      "url": "https://cdn.modrinth.com/data/51shyZVL/versions/zze1l7gB/moreculling-fabric-1.21.1-1.0.11.jar",
+      "sha512": "f80cecf0b53c5e5bd2a16488545d5bbe634e858542c51d028b566aa8c8b196e533ec8b5957e5dfbf02a91cea63659a772067c25849a4ff96de4b8e787781e58e",
+      "enabledByDefault": true,
+      "description": "Culling extra dei blocchi"
+    },
+    {
+      "id": "mouse-tweaks",
+      "name": "mouse-tweaks",
+      "filename": "MouseTweaks-fabric-mc1.21-2.26.jar",
+      "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/ylmBQ38A/MouseTweaks-fabric-mc1.21-2.26.jar",
+      "sha512": "1744a48a47aedcbf19a0a93f78473cf0221fc4782852dca7fc02685719174664b4f9d95d353fcfc16902ac3815594511ba6d9ab14391f9b7e25ec9b2e777927a",
+      "enabledByDefault": true,
+      "description": "Gestione inventario col mouse"
+    },
+    {
+      "id": "no-chat-reports",
+      "name": "no-chat-reports",
+      "filename": "NoChatReports-FABRIC-1.21.1-v2.9.1.jar",
+      "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/D8K0KJXM/NoChatReports-FABRIC-1.21.1-v2.9.1.jar",
+      "sha512": "23bb4a8a6a3f7071281cf97560e12f37e1f5f638a156e3fcb92a50ff0091f1fcfa3e090e7745e4b1175e7c2c784e38d73536a1044db1bf225a182fab758a5a29",
+      "enabledByDefault": true,
+      "description": "Niente segnalazioni chat Mojang"
+    },
+    {
+      "id": "packet-fixer",
+      "name": "packet-fixer",
+      "filename": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+      "url": "https://cdn.modrinth.com/data/c7m1mi73/versions/2C41Q8WX/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+      "sha512": "d0acfaa6ef394fc7d9e677022bda06a6c8be7851ba8860897999775b657b5e10878578fe626505b0c9dbc01d26f559dbb1214aabb081d076824648047094e2e1",
+      "enabledByDefault": true,
+      "description": "Evita kick per pacchetti grandi"
+    },
+    {
+      "id": "presence-footsteps",
+      "name": "presence-footsteps",
+      "filename": "PresenceFootsteps-1.11.2+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/rcTfTZr3/versions/CrvsDgLW/PresenceFootsteps-1.11.2%2B1.21.jar",
+      "sha512": "524e5fd9c063d3ee81baaf4dbe553982a906b9b315dffae4aa64332db22a1f2fa0bb13b339c74ac7c5ddf9a8453b6fdaa9e93abac3c8bc1a9a347405e382f1c5",
+      "enabledByDefault": true,
+      "description": "Suoni dei passi"
+    },
+    {
+      "id": "punchy-fpa",
+      "name": "punchy-fpa",
+      "filename": "punchy-3.2b-fabric-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/8aoMKplv/versions/WZaxBfix/punchy-3.2b-fabric-1.21.1.jar",
+      "sha512": "26556d1802302b8107448239574d4ed335e4a48c662a0118d5798ac35db651a3514512c7b7f115ab48bc62eb35d246a18cbb4cfe73130cfa5de54d40d0426a44",
+      "enabledByDefault": true,
+      "description": "Animazioni in prima persona"
+    },
+    {
+      "id": "punchymoves",
+      "name": "punchymoves",
+      "filename": "punchy-moves-1.0.9b-fabric-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/mzgtK8pY/versions/EfYw6IcF/punchy-moves-1.0.9b-fabric-1.21.1.jar",
+      "sha512": "bfa78e794ceddfd5a72dfe4498446d781754621858140cbfef4983e650df432dae891fdb9fc08293b34ee10ea8c1aedc1d75aae8ddea4a0c58a01cdfd70b72a9",
+      "enabledByDefault": true,
+      "description": "Animazioni e camera in terza persona"
+    },
+    {
+      "id": "reeses-sodium-options",
+      "name": "reeses-sodium-options",
+      "filename": "reeses-sodium-options-fabric-2.2.6+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/Df8j8BZu/reeses-sodium-options-fabric-2.2.6%2Bmc1.21.1.jar",
+      "sha512": "b038644e294a1118924a670a1cd0acecde7fbe85beefd80a880c88effc2bd04b4630b3868279a079731dabe26f8ba011c5a7b8f77b25fd6e5d507569e28e7945",
+      "enabledByDefault": true,
+      "description": "Menu opzioni video migliorato"
+    },
+    {
+      "id": "shulkerboxtooltip",
+      "name": "shulkerboxtooltip",
+      "filename": "shulkerboxtooltip-fabric-5.1.9+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/NSrItCES/shulkerboxtooltip-fabric-5.1.9%2B1.21.1.jar",
+      "sha512": "0de3d88416303c58585bac11921ac60956ccd6dce164c70013e1721c8aef85f38d6440732edbfee50c9f7fa81733ee0b08b32d50dcd103132a6109bf516be56d",
+      "enabledByDefault": true,
+      "description": "Anteprima shulker"
+    },
+    {
+      "id": "smooth-scroll",
+      "name": "smooth-scroll",
+      "filename": "smoothscroll-2.2.1-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/CllP7wW0/versions/1HA8AoCS/smoothscroll-2.2.1-1.21.1.jar",
+      "sha512": "c9bf028f54047c5ad88b4c0fc583ad8924d6dbb58ff9d6a801c68d31a3b5fec92be3309e5022266e8efa178da2dfd2980a368cc42d947ee441136873bd433371",
+      "enabledByDefault": true,
+      "description": "Scroll fluido"
+    },
+    {
+      "id": "smooth-swapping",
+      "name": "smooth-swapping",
+      "filename": "smoothswapping-0.9.3.2-1.21.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ydZic5r4/versions/fJBW6Fkc/smoothswapping-0.9.3.2-1.21.1-fabric.jar",
+      "sha512": "3e4085b09e6bb2ceaebcbc8aecb6c83958076e8d541eacd226d5d2e2b1327ffcfbab413a2f7f2278fb7d4bb6abc1de7ad1a36fc2c903a4aefdaffe278f09b068",
+      "enabledByDefault": true,
+      "description": "Oggetti che scorrono nell'inventario"
+    },
+    {
+      "id": "sodium",
+      "name": "sodium",
+      "filename": "sodium-fabric-0.8.13+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13%2Bmc1.21.1.jar",
+      "sha512": "8614a374593698069a80ac74de8cd9c28f3928d16819a0e0d6320b538e823f7e54e8be06d5ea5a9c268beb0e02073209d1f831a02dede851588b972367680853",
+      "enabledByDefault": true,
+      "description": "Ottimizzazione rendering"
+    },
+    {
+      "id": "sodium-extra",
+      "name": "sodium-extra",
+      "filename": "sodium-extra-fabric-0.9.5+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/CmiqMBZT/sodium-extra-fabric-0.9.5%2Bmc1.21.1.jar",
+      "sha512": "2587475562472b7e5cdc8c2b4409de498815402156524242acbad9672a0c348288b9b3328ec82b9300593d1a02eb71022704742889e5b33b755f75709cf16827",
+      "enabledByDefault": true,
+      "description": "Opzioni grafiche extra"
+    },
+    {
+      "id": "sound-physics-remastered",
+      "name": "sound-physics-remastered",
+      "filename": "sound-physics-remastered-fabric-1.21.1-1.5.2.jar",
+      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/BYhL3BDk/sound-physics-remastered-fabric-1.21.1-1.5.2.jar",
+      "sha512": "b30ca4c5df0e692d779c107c20719d2920021cc44ee07811f2a7c01cf190fc7433798ab35dee10b31a312fd3f1b0f231cc29d04ebd086b82e2068a878080f236",
+      "enabledByDefault": true,
+      "description": "Riverbero e occlusione audio"
+    },
+    {
+      "id": "subtle-effects",
+      "name": "subtle-effects",
+      "filename": "SubtleEffects-fabric-1.21.1-1.15.3.jar",
+      "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/MYSPMJrC/SubtleEffects-fabric-1.21.1-1.15.3.jar",
+      "sha512": "87698eafd9f3262978f6b3ea85d732c30881a7b549d77e948f0aa33464be1afb74b3e72eff6265f0a99edb7fb0093d1177a4e756c1550496313f72d7852cb255",
+      "enabledByDefault": true,
+      "description": "Effetti ambientali"
+    },
+    {
+      "id": "tmp",
+      "name": "tmp",
+      "filename": "TooManyPlayers-1.21-1.1.5.jar",
+      "url": "https://cdn.modrinth.com/data/KPVN4aiJ/versions/8M7dCAf8/TooManyPlayers-1.21-1.1.5.jar",
+      "sha512": "e8413fd306d34743aeadaf50d4d9e7381237653b718caf6fe1536c45b38150f06ac8d5fe847ca46f8158775cb5c0f6f9f496d46c19141c99c2b0c844d1a8ed04",
+      "enabledByDefault": true,
+      "description": "Meno lag con tanti giocatori vicini"
+    },
+    {
+      "id": "tooltip-scroll",
+      "name": "tooltip-scroll",
       "filename": "tooltip-scroll-1.5.1+1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/wySVd6d8/versions/xIlfYF85/tooltip-scroll-1.5.1%2B1.21.1.jar",
       "sha512": "f28b2d838b38f437745a85e944609b06822b513755604cc1a09310bf0790c50b298caca00b7ba143ca5679c676324f18cba1bbbe6de3a73ff75d55790df4a30d",
       "enabledByDefault": true,
-      "description": "Permette di scrollare tooltip lunghi",
-      "category": "Utility"
+      "description": "Scorre i tooltip lunghi"
     },
     {
-      "name": "Just Enough Items (JEI)",
-      "filename": "jei-1.21.1-fabric-19.27.0.340.jar",
-      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/TvqzuFwN/jei-1.21.1-fabric-19.27.0.340.jar",
-      "sha512": "04d4067931010578b55aee55b1e38f7ea2ea3ce8d258ae5d9ece7facfcfcb41349a457ca8bd2ca502577616b84b1c14dbd00b2985ffc6cde5c3d1ec2dd214a04",
+      "id": "visuality",
+      "name": "visuality",
+      "filename": "visuality-0.7.7+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/rI0hvYcd/versions/dhKbgdIb/visuality-0.7.7%2B1.21.jar",
+      "sha512": "793f7164f9caf1b8e2b6b2f9f1327c40179b633217702bf79e16930cc5c548e44e6f0cac4628963fcc9e65cc9d63c4493678840242017c33be92a0e94c880f51",
       "enabledByDefault": true,
-      "description": "Visualizza ricette e utilizzi degli oggetti",
-      "category": "Utility"
+      "description": "Particelle estetiche"
     },
     {
-      "name": "Simple Voice Chat",
-      "filename": "voicechat-fabric-1.21.1-2.6.12.jar",
-      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/a5dpsZGN/voicechat-fabric-1.21.1-2.6.12.jar",
-      "sha512": "17713aee5f42a73620b6f9b8eee4e665d7c1449f39b24db37d7dad6fe024c166345eae24b98b81cf9d56463461d39cd15be8efcbfc528208d052897ad6719e6c",
+      "id": "xaeros-minimap",
+      "name": "xaeros-minimap",
+      "filename": "xaerominimap-fabric-1.21.1-26.6.0.jar",
+      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/W4dcLcUs/xaerominimap-fabric-1.21.1-26.6.0.jar",
+      "sha512": "bad6dfbdfa4fa83c10155380e44e7c7a181c86144cbb377548a3df94e1fdadb88a27dbf18dca89bf8748a49a1c485a03b458e1f74a7881029763297106ed26b7",
       "enabledByDefault": true,
-      "description": "Chat vocale di prossimità in-game",
-      "category": "Social"
+      "description": "Minimappa"
+    },
+    {
+      "id": "xaeros-world-map",
+      "name": "xaeros-world-map",
+      "filename": "xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/XIR7GzC3/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+      "sha512": "7bdf96a45ab729ad5b8c56b1de421ab8c94006a65e62f21e45a4733a38a7a1655b8be03ef3bdfcdc52401c66894b9f4f80fc28b41d47a787a9fa45094629f5c7",
+      "enabledByDefault": true,
+      "description": "Mappa del mondo"
+    },
+    {
+      "id": "zoomify",
+      "name": "zoomify",
+      "filename": "zoomify-2.15.2+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/6jrMC48Z/zoomify-2.15.2%2B1.21.1.jar",
+      "sha512": "ce8db36e77f089f091986b6e8bea1c33433bbcffc7a47fa18d04dea5ecd4910286943600a85b4773fdf4ed5405f52f3c0dc08fea8b1551d7725a26e1f6ef2879",
+      "enabledByDefault": true,
+      "description": "Zoom"
     }
   ],
   "extraFiles": [
     {
-      "path": "config/cobblemon/main.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/cobblemon/main.json",
-      "sha512": "7c8ad5e7901010f38088e49cd9812935573b9f08703f1ca6ec86bdf0157974c4001152b0e0c14984fe99e47b03bd8f827ac75c902c3fc5d870d824979aa128ac",
+      "path": "config/fancymenu/assets/vexmon/icon16.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/icon16.png",
+      "sha512": "15191e08d9c97bd3c5c8fb01c011b4cf55a7d4ac93f0dedfc19747de023e0b3e4e513fba83eb572ff1ae5fa709672eba12a1345eabe3d61cb328739f158a126a",
       "updatable": true
     },
     {
-      "path": "config/mega_showdown/config.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/mega_showdown/config.json",
-      "sha512": "0e8441cc428f96928dd535eed89d72d0cd51a6ab95133948555cf81c8f532fc3e428468199cda35cdb57698cb694e02fe6b0fd4acb1d7dd885c5c106622b8b4c",
+      "path": "config/fancymenu/assets/vexmon/icon32.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/icon32.png",
+      "sha512": "7a9c1daec114f91bc129b11ea371b56d2d592ad59143d08cdc12dbaa0fff82099eb41a76180f631d5685dd2ebb2428a59b3901edb20f4575929fad74e344183f",
       "updatable": true
     },
     {
-      "path": "config/ferritecore.mixin.properties",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/ferritecore.mixin.properties",
-      "sha512": "dc48740f9b0552a91172d8fd5465a9c3497502c6c0dd08379009c4858a3709486831dcfe8bdde2543113cee58b79a8bc611bbecd744c7ae8b12e9ee478331b9a",
+      "path": "config/fancymenu/assets/vexmon/menu/discord_0.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/discord_0.png",
+      "sha512": "8f318e6a7bf51e8fdf78af3c89876dd9f1ddf1e9288b569fdfec7729323e1ffbaa7e26da7a69ebdab195a6515e9cad8cc3494f003e864d8bf1d535cee95bfb1d",
       "updatable": true
     },
     {
-      "path": "config/immediatelyfast.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/immediatelyfast.json",
-      "sha512": "b2e4c22100d3990d8d887a7b10459f2fe380adc691e3fa5c29d4afe71092430054a7fdef463c1615ced5ea5849deddce32bda213f572692edc13722b8a215a90",
+      "path": "config/fancymenu/assets/vexmon/menu/discord_1.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/discord_1.png",
+      "sha512": "be1403947811231e388d0a6baea895638fb82a6b5691f16eebf42de6af30ea515b4541cab6981b3adf8125964c31a1fd31d45a4c603b12003dba780710ba9f17",
       "updatable": true
     },
     {
-      "path": "config/entityculling.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/entityculling.json",
-      "sha512": "cb50796f7fe3db292eaf9a11a96f6e940435264b09a80406fb5c0be71d9b4bd077e66e4073420179b9be1f2dd3ab8da9df51299dc41afb3c8e11ed7bbd82e158",
+      "path": "config/fancymenu/assets/vexmon/menu/emblema.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/emblema.png",
+      "sha512": "d616053c8b36f484343d0dd4f6479c18646f0ec7224aac4908597cfa420b13c393bfefe90f6001dc024e3057ee1c7434c21acdb9bce970b1824469310863ce32",
       "updatable": true
     },
     {
-      "path": "config/continuity.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/continuity.json",
-      "sha512": "7fd46c3ffde96e45dabfced020f477a21d9b0f0fd9fce11caa11b07d4505eaaa5fb27157abea54bae0b2a2b591a327cefe95c28c358f01928d2627a0d5e33ab4",
-      "updatable": false
-    },
-    {
-      "path": "config/accessories.json5",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/accessories.json5",
-      "sha512": "8d4af7c869f23bce280bcdd22f6fa065dccbd2cd95e818d3ff4f3dfd8f4f6c5f8ced462a0b8bb08f54e8d9b65e160ddc18a7a83c705ead45e8a3b21768299d87",
-      "updatable": false
-    },
-    {
-      "path": "config/appleskin.json5",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/appleskin.json5",
-      "sha512": "41bad83eef0be6645a16914a3403b67a59d4c80935c5194d3db04910f92754ce5d2676b47db944f0326ef3c492598d6f34e81e0d259c5b0bf4e2075c3ee86ded",
-      "updatable": false
-    },
-    {
-      "path": "config/skinlayers.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/skinlayers.json",
-      "sha512": "0ccb7e655e79f5af02e7c7a33b342906f51caaa63bf33bb3e7aad265cbefa78cd53086b423d1b68ed27fb5dcf3c7abaec90197debf137fea8c36af866eabfb60",
-      "updatable": false
-    },
-    {
-      "path": "config/visuality.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/visuality.json",
-      "sha512": "d46d67c491190abdaa925477d52f7c5e8c69d69becaba70bc9e6d3cbf2e359901d4794b11bbbe43d5a6e24ab672abf9f2f18bdc9fb0e86b1b636cc5114d498a6",
-      "updatable": false
-    },
-    {
-      "path": "config/tooltipscroll.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/tooltipscroll.json",
-      "sha512": "2f6a127b5e9ce7a04aad6fd93cd2f79901857cee8598d15623ab96747f8fb357baaed80438f8469f1a982281fd5ad2f01a1f118333562d9af6b06cdad0b76f53",
-      "updatable": false
-    },
-    {
-      "path": "config/trender.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/trender.json",
-      "sha512": "cea3e69c7848e74fbacd78f0c663c0ce8c03e9a9725c9ff5b9850325c59552fdbf9624a1c89c606a3de365d04199c6a01e6e1ce4052a050836d935d6f958cf61",
-      "updatable": false
-    },
-    {
-      "path": "config/xaerohud.txt",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/xaerohud.txt",
-      "sha512": "4413c1520b3d0ed97d4462eb9cedcb855b4662c61dba72b66be3536801f15991ff5a83d8eb0b139fa2633fd7707d5ab33dc953258bbda80f60dc6067803b6955",
-      "updatable": false
-    },
-    {
-      "path": "config/fabric/indigo-renderer.properties",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fabric/indigo-renderer.properties",
-      "sha512": "852086cb022f18b34646a16d98539a50646f3de7ec10b7b8562273dd2b3a54f2280ce1cf8df0881dbe72478a3992785719c688d894521577278d42e21189d5b4",
-      "updatable": false
-    },
-    {
-      "path": "options.txt",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/pro/options.txt",
-      "sha512": "7cd960508002f80e18e6615286839fe7fcb42c71b4562624ba0e705973c2e0241f2be6960ceee25f1cd01026538bec70f276f6ca21ae286579ce2f729d348c22",
-      "updatable": false
-    },
-    {
-      "path": "config/iris.properties",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/pro/config/iris.properties",
-      "sha512": "a7b6e21f82451a90b31f693103b0b882226b1b3529b79d45faeb5b8f69dd36191ac33e3cb76c5e2d504d5f33e29894ae5715659a1164dad0c7c94f4adf7dc3ca",
-      "updatable": false
-    },
-    {
-      "path": "shaderpacks/ComplementaryReimagined_r5.7.1.zip",
-      "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/836bPNGo/ComplementaryReimagined_r5.7.1.zip",
-      "sha512": "840149dd8aff5d5d06d0d5a4ea83d4ea7f72eab3cb2b02de513c1f3eaa6e4627f68d9c0915b86fa37edad73cafd4648f156f373da52810cd34c67d797e0f6aef",
+      "path": "config/fancymenu/assets/vexmon/menu/gioca_0.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/gioca_0.png",
+      "sha512": "4cbf45502b325978f3cc322e9c29c228646ded28f70d7a50fa450f0bbec906b09f01d65795b8239f1f091144f03195018b1370f43c76c107a9a4bb0a2d7162c7",
       "updatable": true
     },
     {
-      "path": "servers.dat",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/servers.dat",
-      "sha512": "ae37e70160b6a7368e9f4c711f6fb19b17afb770ff746d6ac3d13af7dec6c1260e1faada91ed6906174ef4e6d2557c3488186383cb796f73c98fb9220d52ce88",
+      "path": "config/fancymenu/assets/vexmon/menu/gioca_1.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/gioca_1.png",
+      "sha512": "b05a400b6917b3401de1cd05808fc84fe183bc8663383f85e57f22611fba7f0eaf941ef887a8a9ec8dd1cba6fb88d5b28e89ab93cbdd646c96dcf154aa1bade2",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/menu/logo.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/logo.png",
+      "sha512": "e3d9d17eefd40ea6e3bccfdf853e6c83dad915ef3441aca70930479d7701fe1744f2b15a94455bc7652f156aed720ea1eef5e023690e7c558ffa534dc10e5530",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/menu/mod_0.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/mod_0.png",
+      "sha512": "8372e7b1dda7b9f54073070409010201868ee674852080c7b5a8097dd250ed3586e8621dab73bd54d8bd42f33e8ce9a45868ea09605cc3d57e7468e7577782b2",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/menu/mod_1.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/mod_1.png",
+      "sha512": "f5b1d05605f5840403a03780a6cd6fc6655261caef195bd419a6f2426432114ae1f75cebe52ee45c7c1501a252f869ef637fc29869567ff4897f09c3a88ea190",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/menu/opzioni_0.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/opzioni_0.png",
+      "sha512": "8372e7b1dda7b9f54073070409010201868ee674852080c7b5a8097dd250ed3586e8621dab73bd54d8bd42f33e8ce9a45868ea09605cc3d57e7468e7577782b2",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/menu/opzioni_1.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/opzioni_1.png",
+      "sha512": "f5b1d05605f5840403a03780a6cd6fc6655261caef195bd419a6f2426432114ae1f75cebe52ee45c7c1501a252f869ef637fc29869567ff4897f09c3a88ea190",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/menu/overlay.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/overlay.png",
+      "sha512": "7f92811bf2d1cf4b0db3a119639b7bb9b0e8e1af00ab568bf918e4faf43c7637c75971f8f322ed5a468eb7114142a70441cb52ae57203766b23bcfd2c655901b",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/menu/pannello_stato.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/pannello_stato.png",
+      "sha512": "f4c6591eb358de36a10eb5d6b4c7d66534fd0b34f7cf297249e548aa6232a0007fa9424746cc36a2660a165154150d33c5cd40faf02e7e8781e25ae492440117",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/menu/sito_0.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/sito_0.png",
+      "sha512": "5a279eabf33fcac5f52d6e847bdf8efaf6d9efd9839c04167da9348678d438083083bb7c69fa4e24832655cb7489adaa839962ae4536611440a4b0c5e8170c41",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/menu/sito_1.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/sito_1.png",
+      "sha512": "3523b1d3f832c041cdf070d146db3e54e40a67e5dd770445027686a0c258a87bbc00cce9c44651f5371d1fc28cb1bdb8a672cf5caa2eac10a9452e3274d33521",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/menu/store_0.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/store_0.png",
+      "sha512": "5ae8ed46d9d9d5d39d2aaa874b47ab8f256e41afa563fc93ba74af3f36813358756714483fd165d31de9ff64008326d3b0ed543a17c568cf3f7be836847c617d",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/menu/store_1.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/store_1.png",
+      "sha512": "58758a7c3d93178230d6329a1b297e24ddcdcfed80ee1cb1d2e3df70668762cd23c0c6353454ad5546bde9e06c9568e92231c8cc8bf19ff50c3c75efb1a3713f",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/menu/velo.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/velo.png",
+      "sha512": "dc190251e82a3822a5a49722e11f068d4ab8f29a5445cd8aa719fa7f26f0e64c2ba95b50a67ccb8e62343d1c9ed44016792de4b1e09336e1759af9e43507a991",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/sfondi/a_plaza_n.jpg",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/sfondi/a_plaza_n.jpg",
+      "sha512": "a6cc04c53c673d2904307a69ace3d7b4d73339c1c8cdf2ef2694eba4fa6bfc446a7b9bb74bf7a35c8b8330138db2310a8ed688ec0f0f4053f309eec6f43d3d9a",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/sfondi/b_street.jpg",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/sfondi/b_street.jpg",
+      "sha512": "94cbe144ec2371cf31a0c13d9db293fad196dc0d5e391efbe53b8abffe7b4e6e02a0b4cf2aa4790e69f93b5fb6d0c33e063bb497ed677d11d0b2745a26464acd",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/sfondi/c_plaza_wide_day.jpg",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/sfondi/c_plaza_wide_day.jpg",
+      "sha512": "9aaf1e487ef832b9dccb04f2e51f3078b646970107764e641efd69deb3440c3a64491da0c40343f7004f93efd62973b2fc85fdd87d67edee6a6c1638da4a6ed7",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/sfondi/c_street_night.jpg",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/sfondi/c_street_night.jpg",
+      "sha512": "868e162638eb113a9942e970df6667738931bf20b05d77d4b93562523a29dfeddf9bea70f0a43454d81f35a7ed3ef3a72bd150ec014f66c2b0d8518aad9ec986",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/sfx/click.ogg",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/sfx/click.ogg",
+      "sha512": "bdde1de87ee2cc3a3ddfb299688f84c531d0dedf081be46fa490465670e6ba05623208fb03b14380f9bf5e1214f490cd5b3bdf4f0ff121f2c35741286be4a1e9",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/sfx/hover.ogg",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/sfx/hover.ogg",
+      "sha512": "e6a57d401d3525fd9cbfaff45b784dff648baa454e234fa3cb6b3638a1d8d7edb23baeee7aa2ee7a2692b5b4d4512aa4c5cc90a8739d460dc85700334f746eac",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/sfx/play.ogg",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/sfx/play.ogg",
+      "sha512": "7e0073dfa1e4c9a71e5f892713178e8f3b5f22e4d59fc977a3cdb3ca31810209a55a6ec320ff4e70ec43f9301d6684f710b6051cb51a6baa44fdf51c3470ec21",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/vexmon.icns",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/vexmon.icns",
+      "sha512": "e604ad8f89be78b5d2f1cedeef43919cb0320b991dbae6ad497b43a67d14e175658e7cf2c05d7b76aa0a33f8832b297b2aa2498921390210577b0a4127875b1c",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/custom_gui_screens.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/custom_gui_screens.txt",
+      "sha512": "c9a0b424ae50982066dc7a1dee0ac802a5983811cf49efad12bfcbc2aea7a79b844b77f9ad8ed954e419f6c05082025dba1d54233ca59a9a661e7635913ca717",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/customizablemenus.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customizablemenus.txt",
+      "sha512": "0ad9a795572cbefe6ec29c6e8541ed5d0f669c31efecaca388ad18de27e93531bf81010df154faaf41c59364582d1867cb3ee7ef666a27cf168a7d8e86f1f498",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/customization/uni_bg.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/uni_bg.txt",
+      "sha512": "381d24fa9615111b387467925de0370c9a2b99485c7c53a66e4f8fd5dc8747b749c3094ae67af5d5751b770a590a73327fb8122b62ba3838c011e3892b3eee05",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/customization/vexmon_loading.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/vexmon_loading.txt",
+      "sha512": "d79c9c226124a72b984a2c97183575563e9a89e234ba8ea23f86c34294adcb78db8b1b3bdac230673adf91ce71812cfb1eacf8b3f104ab9311d131e624da989a",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/customization/vexmon_main_menu_1.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/vexmon_main_menu_1.txt",
+      "sha512": "a8b2ebc0cf5020168bdcfa8b2e9e7d1ed2bd0a5fb5393cf2b33480950f00a7fc121ef3ffed69ea428a8d55d7954e200e00e7ab8c75ca552a633ce4b4fe557129",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/customization/vexmon_main_menu_2.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/vexmon_main_menu_2.txt",
+      "sha512": "6811f2476e592dedb57bc2b85b1c0509429aaf710f252053a1392ede06aa1f700c4af84806658c2970a6344c1d627578effe2c4a446f9bd1f7a916fc7ab838e8",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/customization/vexmon_main_menu_3.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/vexmon_main_menu_3.txt",
+      "sha512": "248f395c5e9c03173e23f569107d45d9e36d8f8cd9f97c6e489c7c0b081c4770e2b51b8b44901026d294d4a4f01af267f8fcdf5f4888c1f8f77aa3c597f082c2",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/customization/vexmon_main_menu_4.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/vexmon_main_menu_4.txt",
+      "sha512": "7729731d3e0ae99388f9eabc3188cc8b94c657ea032119df5c8aed79fc5fa5986022446024b5490febf42a96323305a5c7e1876a0a73536f123bb8b0ccbbc550",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/legacy_checklist.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/legacy_checklist.txt",
+      "sha512": "c50fc96f5bb6d4f6927bdc8ca29862e0e536fd32688557d54d1e81d492c5fca67de4c96b96decb462a4d47aa663f9edb2df4f2a44f0829914e7ea1e6aba00f34",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/options.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/options.txt",
+      "sha512": "4d591685269d826c244f00a6459636c5517aa72651d20038ca061adc074db865b82feb5f8d1caf7ebddd769d5e8b3e9d4105ec594db2e8f723b3db7d0c69fd4b",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/cherry_blossom.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/cherry_blossom.json",
+      "sha512": "cc7b1de4e1b164567e247179bc20416baa2e0135fb687d555bc885e767e3c6edef48be0867c5be32b4e5239e633818a4fa7e446ced23bd3b899efac7714abc56",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/cozy_campfire.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/cozy_campfire.json",
+      "sha512": "fe4d872c589149edd4c695c51df7e8de44908d7826743b0e9dfccb2eeb2abe96c774b531bbfbca202a43d3a2c6ef843e4a899b74c6970309cc465cb0ce29af3c",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/dark.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/dark.json",
+      "sha512": "225cf66c79b084ef7edc07fe96f66940cc5fc4e10edbac346df6227bd4ffa4eb5e3f2cecb5f574fa613443592e0cad7befd3ee08e7c4341848774246f7a4d243",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/dark_high_contrast.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/dark_high_contrast.json",
+      "sha512": "40959e28ee5128a7535c88cf5e4f0706ca69c07b3ad4c75beff601f21f7191bb6690228e0105586a65874a4a1ee476e759a44e28e7111bb1672a9b052953e828",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/light.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/light.json",
+      "sha512": "fd0e95a537a021d9e6ee50d13d94fc1fcdc8a69ad65d5cea63e4ec859e7914274a9547caffb42ccd89e50527843c4d1e066427d97f761254a1e54912820a5d89",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/light_high_contrast.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/light_high_contrast.json",
+      "sha512": "dfb48a3d1c06bc93fbf357a7b6932c6cbf0f45656849d1e5294ef93709311c581d68f5ccfe642abac85bd407e3c02c7e865eac3b25eb477588c016928afb60f4",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/pumpkin_soup.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/pumpkin_soup.json",
+      "sha512": "9b996993e51edd649deb20f9be51ea4672a74854daf75ad1848be6d3628bc65b617a4340eb0c09c213aeb7a6267993d547c2f4afac6d643a6a670fc3c4273031",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/purple_void.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/purple_void.json",
+      "sha512": "bdfd2559299f3aca31d131c3b79ea9d7fb6d957ea5a843820f2ccb1d79007a4c5d2f1137ac9a9ae9c6b4c236b31f8846da5732b0d00059c855dd4d6864051c0d",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/ui_themes/spooky_season.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/spooky_season.json",
+      "sha512": "155fa643e22e497478f32ae051d1a161885924495aed5361921a0442a32a5c5a74d00afe0d1b8fa782d44fcb591da8a820ad2630b94d12c8fa90505011589e67",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/user_variables.db",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/user_variables.db",
+      "sha512": "a3a4a0b12907d7f146cc59a2821fb7657ac139db9bd5dc2c3f7f13b94b7fd81e5cca9dc1def20d0b93de62643dd7a9f8f6d0bc63df0fbc1544b6e8aa41bbc359",
+      "updatable": true
+    },
+    {
+      "path": "resourcepacks/E19 Cobblemon Minimap Icons.zip",
+      "url": "https://cdn.modrinth.com/data/Va3BanZa/versions/juyktUvN/E19%20Cobblemon%20Minimap%20Icons.zip",
+      "sha512": "461f0bac929c61b8e7ae883ac8af69a9d6ea1161c5743331d377d0ce164b0b480e58b3cfe8fba45755aecd0fbea1c9a9a70b6821fa58a55df38d443c3c7bea41",
+      "updatable": true
+    },
+    {
+      "path": "resourcepacks/Fluid & Foolish 1.0.1.zip",
+      "url": "https://cdn.modrinth.com/data/fQdwNxte/versions/UAp4jRDk/Fluid%20%26%20Foolish%201.0.1.zip",
+      "sha512": "09544efccdb63bbd6a2f583184bea82cfe01c78cd36f9bf9343cd8cc0243b19d7993aa280481d42c68c4b19e6abb3b52346d93115d48b50e1e37be9c53efafb9",
+      "updatable": true
+    },
+    {
+      "path": "config/yosbr/options.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/yosbr/pro/options.txt",
+      "sha512": "54313cd5e054a17a3724396a8fe74cd2f14da1adb59811d14df39c540e82790493a4bd01a83f1917680caaa7f31cc755be8776cc455d7ad4b1ea582bc149f562",
+      "updatable": true
+    },
+    {
+      "path": "config/yosbr/config/modmenu.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/yosbr/pro/config/modmenu.json",
+      "sha512": "2ac898fd7a29171945ec3e8b5b6d5affbb6a5023b15986b0c3bf6bc2c2c9c63c615d9169a06cab56ddab3097ced564abd23e450616d225f7e77cf7b2c9142202",
+      "updatable": true
+    },
+    {
+      "path": "config/yosbr/config/sodium-options.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/yosbr/pro/config/sodium-options.json",
+      "sha512": "0a9dcac3676503b65cbf8ce3f05b98f7e22aa38b060ad806384454edd42f8da16df4dc6964264858e27c5aa0f529f758534ee4260b76858d98baf451c9fdae48",
+      "updatable": true
+    },
+    {
+      "path": "config/yosbr/config/iris.properties",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/yosbr/pro/config/iris.properties",
+      "sha512": "aca419074740c85d6466a03394ed4cf92a1882ef01fd4b625c93d6c1ef16a18452beb13057d0eb28a5bd6b7719e61756f66b80b3d16f093ac1333c063305bdf4",
+      "updatable": true
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+      "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+      "sha512": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e",
       "updatable": false
     }
   ]

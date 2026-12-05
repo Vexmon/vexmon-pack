@@ -1,0 +1,153 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = drippy_loading_overlay
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1796500000000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:6a046db9-6880-4be0-b65d-7316f116a81c-1796500000000] = [groups:][instances:]
+}
+
+customization {
+  action = setscale
+  scale = 2.0
+}
+
+customization {
+  action = autoscale
+  basewidth = 1920
+  baseheight = 1080
+}
+
+menu_background {
+  image_path = [source:local]/config/fancymenu/assets/vexmon/sfondi/a_plaza_n.jpg
+  slide = false
+  repeat_texture = false
+  restart_animated_on_menu_load = false
+  instance_identifier = d90c8f57-0905-48d4-8c0c-d1e181c7cfb6-1796500000000
+  background_type = image
+  show_background = true
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = false
+}
+
+element {
+  source = [source:local]/config/fancymenu/assets/vexmon/menu/velo.png
+  repeat_texture = false
+  nine_slice_texture = false
+  nine_slice_texture_border_x = 5
+  nine_slice_texture_border_y = 5
+  image_tint = #FFFFFF
+  restart_animated_on_menu_load = false
+  element_type = image
+  instance_identifier = 8a7ed28d-efcf-409b-a09d-34826488581b-1796500000000
+  custom_element_layer_name = velo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1080
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 960
+  height = 540
+  stretch_x = true
+  stretch_y = true
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 2d8ea5c2-fc26-4887-9646-90244e9ca548-1796500000000
+  [loading_requirement_container_meta:2d8ea5c2-fc26-4887-9646-90244e9ca548-1796500000000] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity_v2 = 0.02
+  invert_parallax = true
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+  rotation_degrees = 0.0
+  advanced_rotation_mode = false
+  vertical_tilt_degrees = 0.0
+  advanced_vertical_tilt_mode = false
+  horizontal_tilt_degrees = 0.0
+  advanced_horizontal_tilt_mode = false
+}
+element {
+  source = [source:local]/config/fancymenu/assets/vexmon/menu/emblema.png
+  repeat_texture = false
+  nine_slice_texture = false
+  nine_slice_texture_border_x = 5
+  nine_slice_texture_border_y = 5
+  image_tint = #FFFFFF
+  restart_animated_on_menu_load = false
+  element_type = image
+  instance_identifier = f7f606ba-27a1-4193-9bd0-2a760155a0a3-1796500000000
+  custom_element_layer_name = logo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1080
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = -64
+  y = -96
+  width = 128
+  height = 128
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 355f10fa-01a0-439e-adc2-991e4c9697c4-1796500000000
+  [loading_requirement_container_meta:355f10fa-01a0-439e-adc2-991e4c9697c4-1796500000000] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity_v2 = 0.02
+  invert_parallax = true
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+  rotation_degrees = 0.0
+  advanced_rotation_mode = false
+  vertical_tilt_degrees = 0.0
+  advanced_vertical_tilt_mode = false
+  horizontal_tilt_degrees = 0.0
+  advanced_horizontal_tilt_mode = false
+}
+vanilla_button {
+  button_element_executable_block_identifier = 42f330ca-218f-41fb-b0f5-9b20c964c1ba-1796500000000
+  [executable_block:42f330ca-218f-41fb-b0f5-9b20c964c1ba-1796500000000][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  navigatable = true
+  widget_active_state_requirement_container_identifier = 5eabb237-52fb-4a2b-9d08-56e9dabe61f3-1796500000000
+  [loading_requirement_container_meta:5eabb237-52fb-4a2b-9d08-56e9dabe61f3-1796500000000] = [groups:][instances:]
+  element_type = vanilla_button
+  instance_identifier = mojang_logo
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 0
+  height = 0
+  element_loading_requirement_container_identifier = b0ab7388-3c8b-45e1-964a-1c0cb0721501-1796500000000
+  [loading_requirement_container_meta:b0ab7388-3c8b-45e1-964a-1c0cb0721501-1796500000000] = [groups:][instances:]
+  is_hidden = true
+  automated_button_clicks = 0
+}
