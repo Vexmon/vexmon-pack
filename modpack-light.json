@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.0.0",
+  "modpackVersion": "2.0.1",
   "mods": [
     {
       "id": "accessories",
@@ -734,49 +734,43 @@
     {
       "path": "config/fancymenu/customization/uni_bg.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/uni_bg.txt",
-      "sha512": "381d24fa9615111b387467925de0370c9a2b99485c7c53a66e4f8fd5dc8747b749c3094ae67af5d5751b770a590a73327fb8122b62ba3838c011e3892b3eee05",
+      "sha512": "d2628da6a7cc2b65f25f26f139180b1d2280166dd0b4aa1c5d5b09f8d96245e3a2a2014f7c5cebfde5dc43eb7b9f44b90aed9c3ecd6edc3b8aae2fc2f4f10faf",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_loading.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/vexmon_loading.txt",
-      "sha512": "d79c9c226124a72b984a2c97183575563e9a89e234ba8ea23f86c34294adcb78db8b1b3bdac230673adf91ce71812cfb1eacf8b3f104ab9311d131e624da989a",
+      "sha512": "4df4bc9b0cb497cf12872dc803a7389281dfcc7ca7d83eb523079177aaf11975254a046547e88f8a72e8513087adb96be570152817059f4bd6f2cef1f4a76bc2",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_1.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/vexmon_main_menu_1.txt",
-      "sha512": "a8b2ebc0cf5020168bdcfa8b2e9e7d1ed2bd0a5fb5393cf2b33480950f00a7fc121ef3ffed69ea428a8d55d7954e200e00e7ab8c75ca552a633ce4b4fe557129",
+      "sha512": "d988014606a08b46fd8e81d2d34fa346a2b81c53504320999b70df5ad6eca63a3c8baf7c43177e40fc231bf1669fe74127b3a4a1ff8b63bbde4e0c41b658739b",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_2.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/vexmon_main_menu_2.txt",
-      "sha512": "6811f2476e592dedb57bc2b85b1c0509429aaf710f252053a1392ede06aa1f700c4af84806658c2970a6344c1d627578effe2c4a446f9bd1f7a916fc7ab838e8",
+      "sha512": "567e7f94e35fcc880b8d80c58418f9c64732aa4a62f4a9aa33ef1a48a3d52fdd830fe1ba598543814796cf24765609ba7a369c62d9cd588cc560092a39ab7c06",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_3.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/vexmon_main_menu_3.txt",
-      "sha512": "248f395c5e9c03173e23f569107d45d9e36d8f8cd9f97c6e489c7c0b081c4770e2b51b8b44901026d294d4a4f01af267f8fcdf5f4888c1f8f77aa3c597f082c2",
+      "sha512": "25723b19760386e45ba132f7617010c7d19052017b4728d27530b3a1d25b502f1cce7d4c805567a8dd140c0e1655aa094721adb9567c6bd00e4f2a94fdb3b647",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_4.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/vexmon_main_menu_4.txt",
-      "sha512": "7729731d3e0ae99388f9eabc3188cc8b94c657ea032119df5c8aed79fc5fa5986022446024b5490febf42a96323305a5c7e1876a0a73536f123bb8b0ccbbc550",
-      "updatable": true
-    },
-    {
-      "path": "config/fancymenu/legacy_checklist.txt",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/legacy_checklist.txt",
-      "sha512": "c50fc96f5bb6d4f6927bdc8ca29862e0e536fd32688557d54d1e81d492c5fca67de4c96b96decb462a4d47aa663f9edb2df4f2a44f0829914e7ea1e6aba00f34",
+      "sha512": "6b28e5d0a78d31c84faea326d5f3001bfcd73b1201a20e25d5d931516e83b57bb72af039bd49933fd2c2908c6e043486e368b65c91f2cac2f31c37339bde7a99",
       "updatable": true
     },
     {
       "path": "config/fancymenu/options.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/options.txt",
-      "sha512": "4d591685269d826c244f00a6459636c5517aa72651d20038ca061adc074db865b82feb5f8d1caf7ebddd769d5e8b3e9d4105ec594db2e8f723b3db7d0c69fd4b",
+      "sha512": "d991a1d5bfd431b75391ded91959d6ebc5715b5874c7419cebdb4559e3c18b40b72519fa3f9dd627cc4ef58dd6ae4d2ac7a4bad4a866b5d89196216e68aa5450",
       "updatable": true
     },
     {
@@ -794,7 +788,7 @@
     {
       "path": "config/fancymenu/ui_themes/dark.json",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/dark.json",
-      "sha512": "225cf66c79b084ef7edc07fe96f66940cc5fc4e10edbac346df6227bd4ffa4eb5e3f2cecb5f574fa613443592e0cad7befd3ee08e7c4341848774246f7a4d243",
+      "sha512": "63551087b036e9013e5bfb8ff0bba60b7991eff11b8fef14d79503cd0f43f59e034a239852cb05393ba5b1be4a4e229de401313a23e09ada5b243d1a28984adb",
       "updatable": true
     },
     {
@@ -852,6 +846,12 @@
       "updatable": true
     },
     {
+      "path": "config/yosbr/servers.dat",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/yosbr/light/servers.dat",
+      "sha512": "c3760ffbc472b008de9c083e6349769c25479de3849ca7eadf7e60eb22d18ffd55fe4be6c850e807e553ff7f505f1e21ce947730bc77508254f75f227e11f5d5",
+      "updatable": true
+    },
+    {
       "path": "config/yosbr/config/modmenu.json",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/yosbr/light/config/modmenu.json",
       "sha512": "2ac898fd7a29171945ec3e8b5b6d5affbb6a5023b15986b0c3bf6bc2c2c9c63c615d9169a06cab56ddab3097ced564abd23e450616d225f7e77cf7b2c9142202",
@@ -861,6 +861,12 @@
       "path": "config/yosbr/config/sodium-options.json",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/yosbr/light/config/sodium-options.json",
       "sha512": "0a9dcac3676503b65cbf8ce3f05b98f7e22aa38b060ad806384454edd42f8da16df4dc6964264858e27c5aa0f529f758534ee4260b76858d98baf451c9fdae48",
+      "updatable": true
+    },
+    {
+      "path": "config/yosbr/config/punchy_moves/tutorial_seen_v1",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/yosbr/light/config/punchy_moves/tutorial_seen_v1",
+      "sha512": "75244b3c4eff246045fccc2bf79e9b4493074b21dbda0ea5fc5d39919361df42aec1374212eb402be76390ca3e67f00518f4db906a29f0f39b1755903574cd4f",
       "updatable": true
     }
   ]

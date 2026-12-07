@@ -9,7 +9,7 @@ layout-meta {
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:6a046db9-6880-4be0-b65d-7316f116a81c-1796500000000] = [groups:][instances:]
+  [loading_requirement_container_meta:cbc12178-33be-407e-8f4e-f1cdc949b7e3-1796500000000] = [groups:][instances:]
 }
 
 customization {
@@ -28,7 +28,7 @@ menu_background {
   slide = false
   repeat_texture = false
   restart_animated_on_menu_load = false
-  instance_identifier = d90c8f57-0905-48d4-8c0c-d1e181c7cfb6-1796500000000
+  instance_identifier = 7ec34608-499c-43a4-a4d4-ee30a7098db2-1796500000000
   background_type = image
   show_background = true
 }
@@ -47,7 +47,7 @@ element {
   image_tint = #FFFFFF
   restart_animated_on_menu_load = false
   element_type = image
-  instance_identifier = 8a7ed28d-efcf-409b-a09d-34826488581b-1796500000000
+  instance_identifier = b7d970db-b1c5-4fc2-a573-af17bec91146-1796500000000
   custom_element_layer_name = velo
   appearance_delay = no_delay
   appearance_delay_seconds = 1.0
@@ -68,8 +68,8 @@ element {
   stretch_x = true
   stretch_y = true
   stay_on_screen = false
-  element_loading_requirement_container_identifier = 2d8ea5c2-fc26-4887-9646-90244e9ca548-1796500000000
-  [loading_requirement_container_meta:2d8ea5c2-fc26-4887-9646-90244e9ca548-1796500000000] = [groups:][instances:]
+  element_loading_requirement_container_identifier = 3bfb39bf-98e0-43be-956c-dbe6984556ac-1796500000000
+  [loading_requirement_container_meta:3bfb39bf-98e0-43be-956c-dbe6984556ac-1796500000000] = [groups:][instances:]
   enable_parallax = false
   parallax_intensity_v2 = 0.02
   invert_parallax = true
@@ -94,7 +94,7 @@ element {
   image_tint = #FFFFFF
   restart_animated_on_menu_load = false
   element_type = image
-  instance_identifier = f7f606ba-27a1-4193-9bd0-2a760155a0a3-1796500000000
+  instance_identifier = 9641d6d8-b2b6-4678-9eb4-53c552af9294-1796500000000
   custom_element_layer_name = logo
   appearance_delay = no_delay
   appearance_delay_seconds = 1.0
@@ -115,8 +115,8 @@ element {
   stretch_x = false
   stretch_y = false
   stay_on_screen = false
-  element_loading_requirement_container_identifier = 355f10fa-01a0-439e-adc2-991e4c9697c4-1796500000000
-  [loading_requirement_container_meta:355f10fa-01a0-439e-adc2-991e4c9697c4-1796500000000] = [groups:][instances:]
+  element_loading_requirement_container_identifier = b780cdc6-9f3b-486a-92dc-0fa286e3ed66-1796500000000
+  [loading_requirement_container_meta:b780cdc6-9f3b-486a-92dc-0fa286e3ed66-1796500000000] = [groups:][instances:]
   enable_parallax = false
   parallax_intensity_v2 = 0.02
   invert_parallax = true
@@ -133,12 +133,12 @@ element {
   advanced_horizontal_tilt_mode = false
 }
 vanilla_button {
-  button_element_executable_block_identifier = 42f330ca-218f-41fb-b0f5-9b20c964c1ba-1796500000000
-  [executable_block:42f330ca-218f-41fb-b0f5-9b20c964c1ba-1796500000000][type:generic] = [executables:]
+  button_element_executable_block_identifier = d4e7e2b5-3137-46b9-8a2c-e416059d95bf-1796500000000
+  [executable_block:d4e7e2b5-3137-46b9-8a2c-e416059d95bf-1796500000000][type:generic] = [executables:]
   restartbackgroundanimations = true
   navigatable = true
-  widget_active_state_requirement_container_identifier = 5eabb237-52fb-4a2b-9d08-56e9dabe61f3-1796500000000
-  [loading_requirement_container_meta:5eabb237-52fb-4a2b-9d08-56e9dabe61f3-1796500000000] = [groups:][instances:]
+  widget_active_state_requirement_container_identifier = fb5efad0-d7fc-49a1-b9e7-30e941f86cb8-1796500000000
+  [loading_requirement_container_meta:fb5efad0-d7fc-49a1-b9e7-30e941f86cb8-1796500000000] = [groups:][instances:]
   element_type = vanilla_button
   instance_identifier = mojang_logo
   anchor_point = vanilla
@@ -146,8 +146,8 @@ vanilla_button {
   y = 0
   width = 0
   height = 0
-  element_loading_requirement_container_identifier = b0ab7388-3c8b-45e1-964a-1c0cb0721501-1796500000000
-  [loading_requirement_container_meta:b0ab7388-3c8b-45e1-964a-1c0cb0721501-1796500000000] = [groups:][instances:]
+  element_loading_requirement_container_identifier = 599ab6fe-ad9b-4032-8fc6-0916c4a2eca4-1796500000000
+  [loading_requirement_container_meta:599ab6fe-ad9b-4032-8fc6-0916c4a2eca4-1796500000000] = [groups:][instances:]
   is_hidden = true
   automated_button_clicks = 0
 }
