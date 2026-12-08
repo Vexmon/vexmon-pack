@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.0.3",
+  "modpackVersion": "2.1.0",
   "mods": [
     {
       "id": "accessories",
@@ -200,19 +200,19 @@
     {
       "name": "pokeclash",
       "filename": "pokeclash-ui-1.0.0+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/mods/pokeclash-ui-1.0.0%2Bmc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/pokeclash-ui-1.0.0%2Bmc1.21.1.jar",
       "sha512": "bb55b7728f080d669b80d88225ecfe7a86312e914c743dd69510d494417a86bcb458e8013ed6686b6bfcd4f658eb215669f3527462fa75ccc42b670901b1333e"
     },
     {
       "name": "ranked_hub",
       "filename": "ranked_hub-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/mods/ranked_hub-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/ranked_hub-1.0.0.jar",
       "sha512": "cf991b05172beb382e5fa3282c23bdc1b486f3797c587614eb31777578787d5e43c582c7f19e2fe2f65fd7c43ac35bd25f43457e26633a10542da5dac19dc77d"
     },
     {
       "name": "vexlibs",
       "filename": "vexlibs-1.2.30+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/mods/vexlibs-1.2.30%2Bmc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.30%2Bmc1.21.1.jar",
       "sha512": "3a6660e1eaa6403e47deafd81ac80b4b6efcfc6cccf8e409961e00947c287accd520fad6d978cd75e5e6368cb7b9241c9afd5bf28cb947186b695721e2221dce"
     }
   ],
@@ -741,277 +741,277 @@
   "extraFiles": [
     {
       "path": "config/fancymenu/assets/vexmon/icon16.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/icon16.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/icon16.png",
       "sha512": "15191e08d9c97bd3c5c8fb01c011b4cf55a7d4ac93f0dedfc19747de023e0b3e4e513fba83eb572ff1ae5fa709672eba12a1345eabe3d61cb328739f158a126a",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/icon32.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/icon32.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/icon32.png",
       "sha512": "7a9c1daec114f91bc129b11ea371b56d2d592ad59143d08cdc12dbaa0fff82099eb41a76180f631d5685dd2ebb2428a59b3901edb20f4575929fad74e344183f",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/discord_0.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/discord_0.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/discord_0.png",
       "sha512": "8f318e6a7bf51e8fdf78af3c89876dd9f1ddf1e9288b569fdfec7729323e1ffbaa7e26da7a69ebdab195a6515e9cad8cc3494f003e864d8bf1d535cee95bfb1d",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/discord_1.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/discord_1.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/discord_1.png",
       "sha512": "be1403947811231e388d0a6baea895638fb82a6b5691f16eebf42de6af30ea515b4541cab6981b3adf8125964c31a1fd31d45a4c603b12003dba780710ba9f17",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/emblema.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/emblema.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/emblema.png",
       "sha512": "d616053c8b36f484343d0dd4f6479c18646f0ec7224aac4908597cfa420b13c393bfefe90f6001dc024e3057ee1c7434c21acdb9bce970b1824469310863ce32",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/gioca_0.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/gioca_0.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/gioca_0.png",
       "sha512": "4cbf45502b325978f3cc322e9c29c228646ded28f70d7a50fa450f0bbec906b09f01d65795b8239f1f091144f03195018b1370f43c76c107a9a4bb0a2d7162c7",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/gioca_1.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/gioca_1.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/gioca_1.png",
       "sha512": "b05a400b6917b3401de1cd05808fc84fe183bc8663383f85e57f22611fba7f0eaf941ef887a8a9ec8dd1cba6fb88d5b28e89ab93cbdd646c96dcf154aa1bade2",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/logo.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/logo.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/logo.png",
       "sha512": "e3d9d17eefd40ea6e3bccfdf853e6c83dad915ef3441aca70930479d7701fe1744f2b15a94455bc7652f156aed720ea1eef5e023690e7c558ffa534dc10e5530",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/mod_0.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/mod_0.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/mod_0.png",
       "sha512": "8372e7b1dda7b9f54073070409010201868ee674852080c7b5a8097dd250ed3586e8621dab73bd54d8bd42f33e8ce9a45868ea09605cc3d57e7468e7577782b2",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/mod_1.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/mod_1.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/mod_1.png",
       "sha512": "f5b1d05605f5840403a03780a6cd6fc6655261caef195bd419a6f2426432114ae1f75cebe52ee45c7c1501a252f869ef637fc29869567ff4897f09c3a88ea190",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/opzioni_0.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/opzioni_0.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/opzioni_0.png",
       "sha512": "8372e7b1dda7b9f54073070409010201868ee674852080c7b5a8097dd250ed3586e8621dab73bd54d8bd42f33e8ce9a45868ea09605cc3d57e7468e7577782b2",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/opzioni_1.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/opzioni_1.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/opzioni_1.png",
       "sha512": "f5b1d05605f5840403a03780a6cd6fc6655261caef195bd419a6f2426432114ae1f75cebe52ee45c7c1501a252f869ef637fc29869567ff4897f09c3a88ea190",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/overlay.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/overlay.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/overlay.png",
       "sha512": "7f92811bf2d1cf4b0db3a119639b7bb9b0e8e1af00ab568bf918e4faf43c7637c75971f8f322ed5a468eb7114142a70441cb52ae57203766b23bcfd2c655901b",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/pannello_stato.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/pannello_stato.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/pannello_stato.png",
       "sha512": "f4c6591eb358de36a10eb5d6b4c7d66534fd0b34f7cf297249e548aa6232a0007fa9424746cc36a2660a165154150d33c5cd40faf02e7e8781e25ae492440117",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/sito_0.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/sito_0.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/sito_0.png",
       "sha512": "5a279eabf33fcac5f52d6e847bdf8efaf6d9efd9839c04167da9348678d438083083bb7c69fa4e24832655cb7489adaa839962ae4536611440a4b0c5e8170c41",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/sito_1.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/sito_1.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/sito_1.png",
       "sha512": "3523b1d3f832c041cdf070d146db3e54e40a67e5dd770445027686a0c258a87bbc00cce9c44651f5371d1fc28cb1bdb8a672cf5caa2eac10a9452e3274d33521",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/store_0.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/store_0.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/store_0.png",
       "sha512": "5ae8ed46d9d9d5d39d2aaa874b47ab8f256e41afa563fc93ba74af3f36813358756714483fd165d31de9ff64008326d3b0ed543a17c568cf3f7be836847c617d",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/store_1.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/store_1.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/store_1.png",
       "sha512": "58758a7c3d93178230d6329a1b297e24ddcdcfed80ee1cb1d2e3df70668762cd23c0c6353454ad5546bde9e06c9568e92231c8cc8bf19ff50c3c75efb1a3713f",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/menu/velo.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/menu/velo.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/velo.png",
       "sha512": "dc190251e82a3822a5a49722e11f068d4ab8f29a5445cd8aa719fa7f26f0e64c2ba95b50a67ccb8e62343d1c9ed44016792de4b1e09336e1759af9e43507a991",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/sfondi/a_plaza_n.jpg",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/sfondi/a_plaza_n.jpg",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/sfondi/a_plaza_n.jpg",
       "sha512": "a6cc04c53c673d2904307a69ace3d7b4d73339c1c8cdf2ef2694eba4fa6bfc446a7b9bb74bf7a35c8b8330138db2310a8ed688ec0f0f4053f309eec6f43d3d9a",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/sfondi/b_street.jpg",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/sfondi/b_street.jpg",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/sfondi/b_street.jpg",
       "sha512": "94cbe144ec2371cf31a0c13d9db293fad196dc0d5e391efbe53b8abffe7b4e6e02a0b4cf2aa4790e69f93b5fb6d0c33e063bb497ed677d11d0b2745a26464acd",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/sfondi/c_plaza_wide_day.jpg",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/sfondi/c_plaza_wide_day.jpg",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/sfondi/c_plaza_wide_day.jpg",
       "sha512": "9aaf1e487ef832b9dccb04f2e51f3078b646970107764e641efd69deb3440c3a64491da0c40343f7004f93efd62973b2fc85fdd87d67edee6a6c1638da4a6ed7",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/sfondi/c_street_night.jpg",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/sfondi/c_street_night.jpg",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/sfondi/c_street_night.jpg",
       "sha512": "868e162638eb113a9942e970df6667738931bf20b05d77d4b93562523a29dfeddf9bea70f0a43454d81f35a7ed3ef3a72bd150ec014f66c2b0d8518aad9ec986",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/sfx/click.ogg",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/sfx/click.ogg",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/sfx/click.ogg",
       "sha512": "bdde1de87ee2cc3a3ddfb299688f84c531d0dedf081be46fa490465670e6ba05623208fb03b14380f9bf5e1214f490cd5b3bdf4f0ff121f2c35741286be4a1e9",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/sfx/hover.ogg",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/sfx/hover.ogg",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/sfx/hover.ogg",
       "sha512": "e6a57d401d3525fd9cbfaff45b784dff648baa454e234fa3cb6b3638a1d8d7edb23baeee7aa2ee7a2692b5b4d4512aa4c5cc90a8739d460dc85700334f746eac",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/sfx/play.ogg",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/sfx/play.ogg",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/sfx/play.ogg",
       "sha512": "7e0073dfa1e4c9a71e5f892713178e8f3b5f22e4d59fc977a3cdb3ca31810209a55a6ec320ff4e70ec43f9301d6684f710b6051cb51a6baa44fdf51c3470ec21",
       "updatable": true
     },
     {
       "path": "config/fancymenu/assets/vexmon/vexmon.icns",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/assets/vexmon/vexmon.icns",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/vexmon.icns",
       "sha512": "e604ad8f89be78b5d2f1cedeef43919cb0320b991dbae6ad497b43a67d14e175658e7cf2c05d7b76aa0a33f8832b297b2aa2498921390210577b0a4127875b1c",
       "updatable": true
     },
     {
       "path": "config/fancymenu/custom_gui_screens.txt",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/custom_gui_screens.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/custom_gui_screens.txt",
       "sha512": "c9a0b424ae50982066dc7a1dee0ac802a5983811cf49efad12bfcbc2aea7a79b844b77f9ad8ed954e419f6c05082025dba1d54233ca59a9a661e7635913ca717",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customizablemenus.txt",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customizablemenus.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customizablemenus.txt",
       "sha512": "0ad9a795572cbefe6ec29c6e8541ed5d0f669c31efecaca388ad18de27e93531bf81010df154faaf41c59364582d1867cb3ee7ef666a27cf168a7d8e86f1f498",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/uni_bg.txt",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/uni_bg.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/uni_bg.txt",
       "sha512": "d2628da6a7cc2b65f25f26f139180b1d2280166dd0b4aa1c5d5b09f8d96245e3a2a2014f7c5cebfde5dc43eb7b9f44b90aed9c3ecd6edc3b8aae2fc2f4f10faf",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_loading.txt",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/vexmon_loading.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_loading.txt",
       "sha512": "4df4bc9b0cb497cf12872dc803a7389281dfcc7ca7d83eb523079177aaf11975254a046547e88f8a72e8513087adb96be570152817059f4bd6f2cef1f4a76bc2",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_1.txt",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/vexmon_main_menu_1.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_main_menu_1.txt",
       "sha512": "d988014606a08b46fd8e81d2d34fa346a2b81c53504320999b70df5ad6eca63a3c8baf7c43177e40fc231bf1669fe74127b3a4a1ff8b63bbde4e0c41b658739b",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_2.txt",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/vexmon_main_menu_2.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_main_menu_2.txt",
       "sha512": "567e7f94e35fcc880b8d80c58418f9c64732aa4a62f4a9aa33ef1a48a3d52fdd830fe1ba598543814796cf24765609ba7a369c62d9cd588cc560092a39ab7c06",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_3.txt",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/vexmon_main_menu_3.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_main_menu_3.txt",
       "sha512": "25723b19760386e45ba132f7617010c7d19052017b4728d27530b3a1d25b502f1cce7d4c805567a8dd140c0e1655aa094721adb9567c6bd00e4f2a94fdb3b647",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_4.txt",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/customization/vexmon_main_menu_4.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_main_menu_4.txt",
       "sha512": "6b28e5d0a78d31c84faea326d5f3001bfcd73b1201a20e25d5d931516e83b57bb72af039bd49933fd2c2908c6e043486e368b65c91f2cac2f31c37339bde7a99",
       "updatable": true
     },
     {
       "path": "config/fancymenu/options.txt",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/options.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/options.txt",
       "sha512": "d991a1d5bfd431b75391ded91959d6ebc5715b5874c7419cebdb4559e3c18b40b72519fa3f9dd627cc4ef58dd6ae4d2ac7a4bad4a866b5d89196216e68aa5450",
       "updatable": true
     },
     {
       "path": "config/fancymenu/ui_themes/cherry_blossom.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/cherry_blossom.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/ui_themes/cherry_blossom.json",
       "sha512": "cc7b1de4e1b164567e247179bc20416baa2e0135fb687d555bc885e767e3c6edef48be0867c5be32b4e5239e633818a4fa7e446ced23bd3b899efac7714abc56",
       "updatable": true
     },
     {
       "path": "config/fancymenu/ui_themes/cozy_campfire.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/cozy_campfire.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/ui_themes/cozy_campfire.json",
       "sha512": "fe4d872c589149edd4c695c51df7e8de44908d7826743b0e9dfccb2eeb2abe96c774b531bbfbca202a43d3a2c6ef843e4a899b74c6970309cc465cb0ce29af3c",
       "updatable": true
     },
     {
       "path": "config/fancymenu/ui_themes/dark.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/dark.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/ui_themes/dark.json",
       "sha512": "63551087b036e9013e5bfb8ff0bba60b7991eff11b8fef14d79503cd0f43f59e034a239852cb05393ba5b1be4a4e229de401313a23e09ada5b243d1a28984adb",
       "updatable": true
     },
     {
       "path": "config/fancymenu/ui_themes/dark_high_contrast.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/dark_high_contrast.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/ui_themes/dark_high_contrast.json",
       "sha512": "40959e28ee5128a7535c88cf5e4f0706ca69c07b3ad4c75beff601f21f7191bb6690228e0105586a65874a4a1ee476e759a44e28e7111bb1672a9b052953e828",
       "updatable": true
     },
     {
       "path": "config/fancymenu/ui_themes/light.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/light.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/ui_themes/light.json",
       "sha512": "fd0e95a537a021d9e6ee50d13d94fc1fcdc8a69ad65d5cea63e4ec859e7914274a9547caffb42ccd89e50527843c4d1e066427d97f761254a1e54912820a5d89",
       "updatable": true
     },
     {
       "path": "config/fancymenu/ui_themes/light_high_contrast.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/light_high_contrast.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/ui_themes/light_high_contrast.json",
       "sha512": "dfb48a3d1c06bc93fbf357a7b6932c6cbf0f45656849d1e5294ef93709311c581d68f5ccfe642abac85bd407e3c02c7e865eac3b25eb477588c016928afb60f4",
       "updatable": true
     },
     {
       "path": "config/fancymenu/ui_themes/pumpkin_soup.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/pumpkin_soup.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/ui_themes/pumpkin_soup.json",
       "sha512": "9b996993e51edd649deb20f9be51ea4672a74854daf75ad1848be6d3628bc65b617a4340eb0c09c213aeb7a6267993d547c2f4afac6d643a6a670fc3c4273031",
       "updatable": true
     },
     {
       "path": "config/fancymenu/ui_themes/purple_void.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/purple_void.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/ui_themes/purple_void.json",
       "sha512": "bdfd2559299f3aca31d131c3b79ea9d7fb6d957ea5a843820f2ccb1d79007a4c5d2f1137ac9a9ae9c6b4c236b31f8846da5732b0d00059c855dd4d6864051c0d",
       "updatable": true
     },
     {
       "path": "config/fancymenu/ui_themes/spooky_season.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/ui_themes/spooky_season.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/ui_themes/spooky_season.json",
       "sha512": "155fa643e22e497478f32ae051d1a161885924495aed5361921a0442a32a5c5a74d00afe0d1b8fa782d44fcb591da8a820ad2630b94d12c8fa90505011589e67",
       "updatable": true
     },
     {
       "path": "config/fancymenu/user_variables.db",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/config/fancymenu/user_variables.db",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/user_variables.db",
       "sha512": "a3a4a0b12907d7f146cc59a2821fb7657ac139db9bd5dc2c3f7f13b94b7fd81e5cca9dc1def20d0b93de62643dd7a9f8f6d0bc63df0fbc1544b6e8aa41bbc359",
       "updatable": true
     },
@@ -1029,37 +1029,37 @@
     },
     {
       "path": "config/yosbr/options.txt",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/yosbr/pro/options.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/yosbr/pro/options.txt",
       "sha512": "54313cd5e054a17a3724396a8fe74cd2f14da1adb59811d14df39c540e82790493a4bd01a83f1917680caaa7f31cc755be8776cc455d7ad4b1ea582bc149f562",
       "updatable": true
     },
     {
       "path": "config/yosbr/servers.dat",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/yosbr/pro/servers.dat",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/yosbr/pro/servers.dat",
       "sha512": "c3760ffbc472b008de9c083e6349769c25479de3849ca7eadf7e60eb22d18ffd55fe4be6c850e807e553ff7f505f1e21ce947730bc77508254f75f227e11f5d5",
       "updatable": true
     },
     {
       "path": "config/yosbr/config/modmenu.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/yosbr/pro/config/modmenu.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/yosbr/pro/config/modmenu.json",
       "sha512": "2ac898fd7a29171945ec3e8b5b6d5affbb6a5023b15986b0c3bf6bc2c2c9c63c615d9169a06cab56ddab3097ced564abd23e450616d225f7e77cf7b2c9142202",
       "updatable": true
     },
     {
       "path": "config/yosbr/config/sodium-options.json",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/yosbr/pro/config/sodium-options.json",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/yosbr/pro/config/sodium-options.json",
       "sha512": "0a9dcac3676503b65cbf8ce3f05b98f7e22aa38b060ad806384454edd42f8da16df4dc6964264858e27c5aa0f529f758534ee4260b76858d98baf451c9fdae48",
       "updatable": true
     },
     {
       "path": "config/yosbr/config/punchy_moves/tutorial_seen_v1",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/yosbr/pro/config/punchy_moves/tutorial_seen_v1",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/yosbr/pro/config/punchy_moves/tutorial_seen_v1",
       "sha512": "75244b3c4eff246045fccc2bf79e9b4493074b21dbda0ea5fc5d39919361df42aec1374212eb402be76390ca3e67f00518f4db906a29f0f39b1755903574cd4f",
       "updatable": true
     },
     {
       "path": "config/yosbr/config/iris.properties",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/yosbr/pro/config/iris.properties",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/yosbr/pro/config/iris.properties",
       "sha512": "aca419074740c85d6466a03394ed4cf92a1882ef01fd4b625c93d6c1ef16a18452beb13057d0eb28a5bd6b7719e61756f66b80b3d16f093ac1333c063305bdf4",
       "updatable": true
     },
@@ -1071,9 +1071,13 @@
     },
     {
       "path": "config/yosbr/shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/yosbr/pro/shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/yosbr/pro/shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt",
       "sha512": "f9711d279f18bb89b2f38fd7ba4f46616fbf647c1e3b97fbffe252b1b58921e72f76e66d3b0f7cd92f03eb9051d9767b392bdf075736bde7881ac46dd91dfd97",
       "updatable": true
     }
-  ]
+  ],
+  "changelog": {
+    "date": "2026-12-09",
+    "text": "Benvenuto nella nuova season di Vexmon! Cobblemon 1.8, menu nuovo, edizione scelta in base al tuo PC e shader più leggeri."
+  }
 }

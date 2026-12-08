@@ -2,20 +2,20 @@
 
 Manifest del modpack client Vexmon: mod, config e file che il launcher scarica.
 
-Questo è il branch `nuova-season`: il Vexmon Client della nuova season. Il launcher vecchio legge solo `main` (vecchia season), quindi non vede questo branch. Quando la vecchia season chiude, `nuova-season` sostituisce `main`.
+Il branch `main` contiene il Vexmon Client della nuova season.
 
 ## Cosa fa
 
-La repo contiene tre manifest JSON, uno per edizione. Il launcher nuovo (`vexmon-launcher`, branch `tauri-rewrite`) li legge e scarica mod, resource pack, shader e file di config. Ogni file ha URL e hash SHA512. Mod, resource pack e shader arrivano dal CDN di Modrinth. Menu, config e jar non su Modrinth sono serviti da `raw.githubusercontent.com` da questo branch.
+La repo contiene tre manifest JSON, uno per edizione. Il launcher (`vexmon-launcher` 2.x) li legge e scarica mod, resource pack, shader e file di config. Ogni file ha URL e hash SHA512. Mod, resource pack e shader arrivano dal CDN di Modrinth. Menu, config e jar non su Modrinth sono serviti da `raw.githubusercontent.com` dal branch `main`.
 
 ## Stato
 
 | | |
 |---|---|
-| Versione | `2.0.0` (`modpackVersion`) |
+| Versione | `2.1.0` (`modpackVersion`) |
 | Minecraft | 1.21.1, Fabric Loader 0.20.1 |
 | Cobblemon nel pack | `1.8.4+1.21.1` (stessa versione del server) |
-| Usato da | launcher nuovo, non ancora rilasciato |
+| Usato da | launcher 2.x; il `.mrpack` per altri launcher è nelle release di questa repo |
 
 ## Origine
 
@@ -32,19 +32,20 @@ Interna.
 | `files/yosbr/<edizione>/` | Impostazioni di primo avvio: `options.txt` e config delle mod. YOSBR non sovrascrive le scelte del giocatore |
 | `files/mods/` | Jar non presenti su Modrinth: `vexlibs`, `pokeclash-ui`, `ranked_hub` |
 
-Ogni manifest ha quattro chiavi:
+Ogni manifest ha queste chiavi:
 
 - `modpackVersion`: versione del pack.
 - `mods`: mod obbligatorie (`name`, `filename`, `url`, `sha512`).
 - `optionalMods`: mod opzionali, con `enabledByDefault` e `description`.
 - `extraFiles`: file copiati nella cartella del gioco (`path`, `url`, `sha512`, `updatable`).
+- `changelog` (facoltativo): riquadro Novità nella Home del launcher (`date`, `text`).
 
 ## Generare i manifest
 
 Non si modificano a mano. Lo script `progetti/modpack-client/strumenti/genera_manifest.py` della repo `Vexmon/vexmon-hq` genera manifest e `files/`. Lista mod, edizioni e motivi delle scelte sono nel `README.md` di `progetti/modpack-client/`.
 
 ```
-python strumenti/genera_manifest.py lavoro/plan.json lavoro/server-jars pacchetto <clone di vexmon-pack> --versione 2.0.1
+python strumenti/genera_manifest.py lavoro/plan.json lavoro/server-jars pacchetto <clone di vexmon-pack> --versione 2.1.1 [--novita "testo"]
 ```
 
 A ogni cambio aumenta `--versione` (`modpackVersion`): il launcher aggiorna solo se la versione cambia.
@@ -53,8 +54,8 @@ A ogni cambio aumenta `--versione` (`modpackVersion`): il launcher aggiorna solo
 
 | Branch | Uso |
 |---|---|
-| `main` | Vecchia season: manifest letti dal launcher vecchio. Non toccare finché la vecchia season è aperta |
-| `nuova-season` | Nuova season (Vexmon Client), letto dal launcher nuovo |
+| `main` | Nuova season: manifest letti dal launcher. La vecchia season è nel tag `vecchia-season` |
+| `nuova-season` | Fermo alla 2.1.0: lo leggono solo le copie di prova del launcher 2.0.0, che si aggiornano da sole |
 
 ## Maintainer
 
