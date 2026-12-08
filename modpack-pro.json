@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.0.1",
+  "modpackVersion": "2.0.2",
   "mods": [
     {
       "id": "accessories",
@@ -1068,6 +1068,12 @@
       "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
       "sha512": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e",
       "updatable": false
+    },
+    {
+      "path": "config/yosbr/shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/nuova-season/files/yosbr/pro/shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt",
+      "sha512": "f9711d279f18bb89b2f38fd7ba4f46616fbf647c1e3b97fbffe252b1b58921e72f76e66d3b0f7cd92f03eb9051d9767b392bdf075736bde7881ac46dd91dfd97",
+      "updatable": true
     }
   ]
 }
