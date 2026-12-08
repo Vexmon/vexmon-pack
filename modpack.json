@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.0.2",
+  "modpackVersion": "2.0.3",
   "mods": [
     {
       "id": "accessories",
@@ -385,9 +385,9 @@
     {
       "id": "punchy-fpa",
       "name": "Punchy!",
-      "filename": "punchy-3.2b-fabric-1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/8aoMKplv/versions/WZaxBfix/punchy-3.2b-fabric-1.21.1.jar",
-      "sha512": "26556d1802302b8107448239574d4ed335e4a48c662a0118d5798ac35db651a3514512c7b7f115ab48bc62eb35d246a18cbb4cfe73130cfa5de54d40d0426a44",
+      "filename": "punchy-3.2c-fabric-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/8aoMKplv/versions/2MW6fQNz/punchy-3.2c-fabric-1.21.1.jar",
+      "sha512": "9261b43c3e778ad0bc4f4db033ceae8fa6e274e441100da5eef8094c51dd76e5e130a5b4581193586261d7ac720913122e4cbf5b6eb5d7df17dedbb68cfb5654",
       "enabledByDefault": true,
       "description": "Animazioni in prima persona",
       "category": "Animazioni"
@@ -395,9 +395,9 @@
     {
       "id": "punchymoves",
       "name": "Punchy! Moves",
-      "filename": "punchy-moves-1.0.9b-fabric-1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/mzgtK8pY/versions/EfYw6IcF/punchy-moves-1.0.9b-fabric-1.21.1.jar",
-      "sha512": "bfa78e794ceddfd5a72dfe4498446d781754621858140cbfef4983e650df432dae891fdb9fc08293b34ee10ea8c1aedc1d75aae8ddea4a0c58a01cdfd70b72a9",
+      "filename": "punchy-moves-1.1-fabric-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/mzgtK8pY/versions/bG4ByUN1/punchy-moves-1.1-fabric-1.21.1.jar",
+      "sha512": "03e4f977ba5c978ae5294e55723e58061114be4a21bdfc304c1260ca66134c80090f0546b9c766bbd18c9b213034331a9d61461d45d2d1d04a6a74a734da09a5",
       "enabledByDefault": true,
       "description": "Animazioni e camera in terza persona",
       "category": "Animazioni"
