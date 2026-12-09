@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.2.0",
+  "modpackVersion": "2.2.1",
   "mods": [
     {
       "id": "accessories",
@@ -820,25 +820,25 @@
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_1.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_main_menu_1.txt",
-      "sha512": "d988014606a08b46fd8e81d2d34fa346a2b81c53504320999b70df5ad6eca63a3c8baf7c43177e40fc231bf1669fe74127b3a4a1ff8b63bbde4e0c41b658739b",
+      "sha512": "3153b2cce1db1174a0dfbfde2276410c6588c876bf9dc8ab56f770ba11020a9946f38efeb0ed34fc43bb71deca80c8c8c789bbaa3843f0c8de5ebb1e0493c523",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_2.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_main_menu_2.txt",
-      "sha512": "567e7f94e35fcc880b8d80c58418f9c64732aa4a62f4a9aa33ef1a48a3d52fdd830fe1ba598543814796cf24765609ba7a369c62d9cd588cc560092a39ab7c06",
+      "sha512": "d92ff1456c94a59941ca72d8a1d18d84681e413a59ec266431bccc1cc7e5edb172d9a8b1f6f9795f589194789722182896478b9e4ea9478278e028e6298aac29",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_3.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_main_menu_3.txt",
-      "sha512": "25723b19760386e45ba132f7617010c7d19052017b4728d27530b3a1d25b502f1cce7d4c805567a8dd140c0e1655aa094721adb9567c6bd00e4f2a94fdb3b647",
+      "sha512": "891a690d4cd34608a08fea9413ec653efefd6351f0578028b38db2416bd73aa71d6d198230d6c0152bbe325cc81f8f03bf25dc7b89e8c46dac9a57593db1dcd8",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_4.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_main_menu_4.txt",
-      "sha512": "6b28e5d0a78d31c84faea326d5f3001bfcd73b1201a20e25d5d931516e83b57bb72af039bd49933fd2c2908c6e043486e368b65c91f2cac2f31c37339bde7a99",
+      "sha512": "f4e5db003db933bf6f9d850fcac262bd96dae87640997c1a030f0f5ef13a25743045967f695c6464e39d2737822903ca2898f6b4771aad745ede641b911f45a3",
       "updatable": true
     },
     {

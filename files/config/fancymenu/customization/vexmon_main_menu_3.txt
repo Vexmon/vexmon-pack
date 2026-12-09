@@ -136,7 +136,7 @@ element {
 
 element {
   button_element_executable_block_identifier = 5292cb50-9f80-4801-8f39-0ffa88e6ba56-1796500000000
-  [executable_action_instance:d01bb4ba-6dfb-4c22-a598-3dd32cd0cf75-1796500000000][action_type:joinserver] = play.vexmon.it:25565
+  [executable_action_instance:d01bb4ba-6dfb-4c22-a598-3dd32cd0cf75-1796500000000][action_type:joinserver] = play.vexmon.it
   [executable_block:5292cb50-9f80-4801-8f39-0ffa88e6ba56-1796500000000][type:generic] = [executables:d01bb4ba-6dfb-4c22-a598-3dd32cd0cf75-1796500000000;]
   backgroundnormal = [source:local]/config/fancymenu/assets/vexmon/menu/gioca_0.png
   backgroundhovered = [source:local]/config/fancymenu/assets/vexmon/menu/gioca_1.png
@@ -584,7 +584,7 @@ element {
 
 element {
   button_element_executable_block_identifier = e797fa67-3b6d-4205-9ab5-6f7064f6745e-1796500000000
-  [executable_action_instance:8309b4cf-f505-4de4-a425-d21d4bb5c4c5-1796500000000][action_type:joinserver] = play.vexmon.it:25565
+  [executable_action_instance:8309b4cf-f505-4de4-a425-d21d4bb5c4c5-1796500000000][action_type:joinserver] = play.vexmon.it
   [executable_block:e797fa67-3b6d-4205-9ab5-6f7064f6745e-1796500000000][type:generic] = [executables:8309b4cf-f505-4de4-a425-d21d4bb5c4c5-1796500000000;]
   backgroundnormal = [source:local]/config/fancymenu/assets/vexmon/menu/pannello_stato.png
   backgroundhovered = [source:local]/config/fancymenu/assets/vexmon/menu/pannello_stato.png
@@ -598,7 +598,7 @@ element {
   navigatable = true
   widget_active_state_requirement_container_identifier = 3b5a84ed-e042-4e6a-97f2-ba551a10ab8b-1796500000000
   [loading_requirement_container_meta:3b5a84ed-e042-4e6a-97f2-ba551a10ab8b-1796500000000] = [groups:][instances:]
-  label = &a● &f{"placeholder":"split_text","values":{"input":"{"placeholder":"serverplayercount","values":{"ip":"play.vexmon.it:25565"}}","regex":"/","max_parts":"-1","split_index":"0"}} &7allenatori online
+  label = &a● &f{"placeholder":"split_text","values":{"input":"{"placeholder":"serverplayercount","values":{"ip":"play.vexmon.it"}}","regex":"/","max_parts":"-1","split_index":"0"}} &7allenatori online
   underline_label_on_hover = false
   label_scale = 1.0
   label_shadow = true
@@ -640,7 +640,7 @@ element {
   stay_on_screen = false
   element_loading_requirement_container_identifier = 361bae9e-0bcc-41bd-b36a-2951e2a510ac-1796500000000
   [loading_requirement_container_meta:361bae9e-0bcc-41bd-b36a-2951e2a510ac-1796500000000] = [groups:][instances:3bd98a33-de13-4912-87e7-15306c1a428f-1796500000000;]
-  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][req_id:3bd98a33-de13-4912-87e7-15306c1a428f-1796500000000] = play.vexmon.it:25565
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][req_id:3bd98a33-de13-4912-87e7-15306c1a428f-1796500000000] = play.vexmon.it
   enable_parallax = false
   parallax_intensity_v2 = 0.02
   invert_parallax = true
@@ -659,7 +659,7 @@ element {
 
 element {
   button_element_executable_block_identifier = 4d5ea489-9a53-4f1d-8438-737306c44b0b-1796500000000
-  [executable_action_instance:7fda39e9-9ae1-4a37-a316-c439f8f9d974-1796500000000][action_type:joinserver] = play.vexmon.it:25565
+  [executable_action_instance:7fda39e9-9ae1-4a37-a316-c439f8f9d974-1796500000000][action_type:joinserver] = play.vexmon.it
   [executable_block:4d5ea489-9a53-4f1d-8438-737306c44b0b-1796500000000][type:generic] = [executables:7fda39e9-9ae1-4a37-a316-c439f8f9d974-1796500000000;]
   backgroundnormal = [source:local]/config/fancymenu/assets/vexmon/menu/pannello_stato.png
   backgroundhovered = [source:local]/config/fancymenu/assets/vexmon/menu/pannello_stato.png
@@ -715,7 +715,7 @@ element {
   stay_on_screen = false
   element_loading_requirement_container_identifier = 7c0731c3-f13d-4119-9277-a07a751039e2-1796500000000
   [loading_requirement_container_meta:7c0731c3-f13d-4119-9277-a07a751039e2-1796500000000] = [groups:][instances:6a1ecbec-d030-4d6d-ab39-3abed58b9138-1796500000000;]
-  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if_not][req_id:6a1ecbec-d030-4d6d-ab39-3abed58b9138-1796500000000] = play.vexmon.it:25565
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if_not][req_id:6a1ecbec-d030-4d6d-ab39-3abed58b9138-1796500000000] = play.vexmon.it
   enable_parallax = false
   parallax_intensity_v2 = 0.02
   invert_parallax = true
