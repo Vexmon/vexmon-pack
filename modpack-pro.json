@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.2.1",
+  "modpackVersion": "2.3.0",
   "mods": [
     {
       "id": "accessories",
@@ -1037,7 +1037,7 @@
     {
       "path": "config/yosbr/options.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/yosbr/pro/options.txt",
-      "sha512": "54313cd5e054a17a3724396a8fe74cd2f14da1adb59811d14df39c540e82790493a4bd01a83f1917680caaa7f31cc755be8776cc455d7ad4b1ea582bc149f562",
+      "sha512": "2f37d0d37a3055a8b82328736a2bb07d17bec9232f7439281040a91f3129a001ac7117a47a0131033b2524efe060fb45cd291fd39aee8c12bc39e23aec9b050d",
       "updatable": true
     },
     {
@@ -1088,8 +1088,32 @@
     "url": "http://pack.vexmon.it:25566/main.zip",
     "sha1Url": "http://pack.vexmon.it:25566/main.sha1"
   },
+  "keybinds": {
+    "key_gui.xaero_open_map": "key.keyboard.j",
+    "key_key.toomanyplayers.toggleMod": "key.keyboard.unknown",
+    "key_key.mute_microphone": "key.keyboard.unknown",
+    "key_key.catchrate.show_comparison": "key.keyboard.unknown",
+    "key_key.catchrate.toggle_hud": "key.keyboard.unknown",
+    "key_iris.keybind.shaderPackSelection": "key.keyboard.unknown",
+    "key_iris.keybind.reload": "key.keyboard.unknown",
+    "key_gui.xaero_new_waypoint": "key.keyboard.unknown",
+    "key_key.hide_icons": "key.keyboard.unknown",
+    "key_key.saveToolbarActivator": "key.keyboard.unknown",
+    "key_key.loadToolbarActivator": "key.keyboard.unknown",
+    "key_accessories.key.open_accessories_screen": "key.keyboard.h",
+    "key_key.jei.focusSearch": "key.keyboard.unknown",
+    "key_key.punchy_moves.emote_menu": "key.keyboard.x",
+    "key_key.punchy_moves.free_camera": "key.keyboard.unknown",
+    "key_key.punchy_moves.camera_toggle_v": "key.keyboard.unknown",
+    "key_key.punchy_moves.emote.hello": "key.keyboard.unknown",
+    "key_key.punchy_moves.emote.hello_b": "key.keyboard.unknown",
+    "key_key.punchy_moves.emote.cool_emote": "key.keyboard.unknown",
+    "key_key.punchy_moves.emote.shuuba_dance": "key.keyboard.unknown",
+    "key_key.punchy.triggerable.punchy_sword_inspect_rework": "key.keyboard.unknown",
+    "key_key.punchy.triggerable.punchy_sword_inspect_old": "key.keyboard.unknown"
+  },
   "changelog": {
     "date": "2026-12-09",
-    "text": "Benvenuto nella nuova season di Vexmon! Entri nel server più in fretta: le texture del server restano caricate e si scaricano prima di avviare il gioco."
+    "text": "Tasti puliti: ogni tasto fa una cosa sola. C fa lo zoom, X apre il menu delle emote. Entri nel server più in fretta: le texture del server restano caricate."
   }
 }

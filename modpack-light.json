@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.2.1",
+  "modpackVersion": "2.3.0",
   "mods": [
     {
       "id": "accessories",
@@ -849,7 +849,7 @@
     {
       "path": "config/yosbr/options.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/yosbr/light/options.txt",
-      "sha512": "44a758e43a9b7182ee0fd414bb25b857635ccfbcaa7d6e20eb9e97a5b89554551bfa7271b354b12c000749dfe092e8a652b2eb33b0beb2b0a039933e339b22ca",
+      "sha512": "cd14d33de0b2f6b376cec72a075b0a2dc25ed9b66cec855be1b7ae3582929cad5b3427e82a3ac4c93062438ef1450dc470571af433a3fc35027788a39900b289",
       "updatable": true
     },
     {
@@ -882,8 +882,23 @@
     "url": "http://pack.vexmon.it:25566/main.zip",
     "sha1Url": "http://pack.vexmon.it:25566/main.sha1"
   },
+  "keybinds": {
+    "key_gui.xaero_open_map": "key.keyboard.j",
+    "key_key.toomanyplayers.toggleMod": "key.keyboard.unknown",
+    "key_key.mute_microphone": "key.keyboard.unknown",
+    "key_key.catchrate.show_comparison": "key.keyboard.unknown",
+    "key_key.catchrate.toggle_hud": "key.keyboard.unknown",
+    "key_gui.xaero_new_waypoint": "key.keyboard.unknown",
+    "key_key.hide_icons": "key.keyboard.unknown",
+    "key_key.saveToolbarActivator": "key.keyboard.unknown",
+    "key_key.loadToolbarActivator": "key.keyboard.unknown",
+    "key_accessories.key.open_accessories_screen": "key.keyboard.h",
+    "key_key.jei.focusSearch": "key.keyboard.unknown",
+    "key_key.punchy.triggerable.punchy_sword_inspect_rework": "key.keyboard.unknown",
+    "key_key.punchy.triggerable.punchy_sword_inspect_old": "key.keyboard.unknown"
+  },
   "changelog": {
     "date": "2026-12-09",
-    "text": "Benvenuto nella nuova season di Vexmon! Entri nel server più in fretta: le texture del server restano caricate e si scaricano prima di avviare il gioco."
+    "text": "Tasti puliti: ogni tasto fa una cosa sola. C fa lo zoom, X apre il menu delle emote. Entri nel server più in fretta: le texture del server restano caricate."
   }
 }
