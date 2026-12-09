@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.1.0",
+  "modpackVersion": "2.2.0",
   "mods": [
     {
       "id": "accessories",
@@ -133,6 +133,13 @@
       "filename": "placeholder-api-2.4.2+1.21.jar",
       "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar",
       "sha512": "fc13d3a5c048dbaab86318edaf8b6c6b46ef9f1d367e8f063d19f5a9b0da66c5ae419d92c8c4608edc89a01eb44d91ffcf017fea73f39b222cbd85e82f70a233"
+    },
+    {
+      "id": "resourcepackcached",
+      "name": "ResourcePackCached",
+      "filename": "rpc-1.3.0+1.20.3-1.21.11-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/d4phKsx2/versions/pjpwJsA4/rpc-1.3.0%2B1.20.3-1.21.11-fabric.jar",
+      "sha512": "938ea233a6a3e69751e5c5000752ba44b6bcdb622e497cf137ab7a7f0e2a6b50bc5f1761c9c89b29a87b86a46a7369362dff3db725b522bce93d25c220084f34"
     },
     {
       "id": "simple-voice-chat",
@@ -870,8 +877,13 @@
       "updatable": true
     }
   ],
+  "serverPack": {
+    "id": "67378fbc-6593-40f6-b02d-a13d751ab77d",
+    "url": "http://pack.vexmon.it:25566/main.zip",
+    "sha1Url": "http://pack.vexmon.it:25566/main.sha1"
+  },
   "changelog": {
     "date": "2026-12-09",
-    "text": "Benvenuto nella nuova season di Vexmon! Cobblemon 1.8, menu nuovo, edizione scelta in base al tuo PC e shader più leggeri."
+    "text": "Benvenuto nella nuova season di Vexmon! Entri nel server più in fretta: le texture del server restano caricate e si scaricano prima di avviare il gioco."
   }
 }
