@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.4.2",
+  "modpackVersion": "2.4.3",
   "mods": [
     {
       "id": "accessories",
@@ -182,9 +182,9 @@
     },
     {
       "name": "vexlibs",
-      "filename": "vexlibs-1.2.40+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.40%2Bmc1.21.1.jar",
-      "sha512": "67cff909c466fc789eee1b9fc4cb40318c623fd5b974fbac506f5efa38f3b75237aff2eaf3ec0b0198b11e78fa8a9ce111a37663e91dd49a4db7f643119e8bfe"
+      "filename": "vexlibs-1.2.41+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.41%2Bmc1.21.1.jar",
+      "sha512": "86e201f3fc09e1d464f496e08b22473378d6c75a69b8864094f42e434fad009b1f7ee33944893c292fbd6837ec2a9d65683dfbd536f1da40462d50f2433d3040"
     }
   ],
   "optionalMods": [
@@ -855,7 +855,7 @@
     {
       "path": "config/yosbr/options.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/yosbr/light/options.txt",
-      "sha512": "fe5e5eab1e9e372077984fc5ca9fe6ae6ec9e915e145d72dd1248eff5025f950a9eda1b1da2dc838615c5c5f374970496a47929822741fedee0d5bfe20916872",
+      "sha512": "2b48749177fa355fcc33606d426bc9b124f72cf93927e11164795b86357d15074a4b6400e15709f54006ca74c9a917879b5628bfd42a610158d8f455e37531ec",
       "updatable": true
     },
     {
@@ -907,10 +907,12 @@
     "key_accessories.key.open_accessories_screen": "key.keyboard.h",
     "key_key.jei.focusSearch": "key.keyboard.unknown",
     "key_key.punchy.triggerable.punchy_sword_inspect_rework": "key.keyboard.unknown",
-    "key_key.punchy.triggerable.punchy_sword_inspect_old": "key.keyboard.unknown"
+    "key_key.punchy.triggerable.punchy_sword_inspect_old": "key.keyboard.unknown",
+    "key_key.voice_chat_group": "key.keyboard.unknown",
+    "key_key.customgui.open_pokepad": "key.keyboard.g"
   },
   "changelog": {
     "date": "2026-12-10",
-    "text": "Più FPS con tanti Pokémon: quelli lontani si animano meno spesso e oltre i 64 blocchi non vengono disegnati. Pesca: quando un Pokémon abbocca parte un minigioco (tieni premuto il tasto sinistro o lo spazio) e ora vedi quello che stai tirando su, il Pokémon o l'oggetto."
+    "text": "Nuovo tasto G: apre il PokePad senza tenerlo in mano. I gruppi della chat vocale non sono più su G: aprili dal menu della chat vocale (V). Puoi cambiare i tasti in Opzioni, Controlli. Più FPS con tanti Pokémon: quelli lontani si animano meno spesso e oltre i 64 blocchi non vengono disegnati. Pesca: quando un Pokémon abbocca parte un minigioco (tieni premuto il tasto sinistro o lo spazio) e ora vedi quello che stai tirando su, il Pokémon o l'oggetto."
   }
 }
