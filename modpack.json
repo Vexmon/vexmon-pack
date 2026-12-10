@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.3.1",
+  "modpackVersion": "2.3.2",
   "mods": [
     {
       "id": "accessories",
@@ -183,9 +183,9 @@
     },
     {
       "name": "vexlibs",
-      "filename": "vexlibs-1.2.35+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.35%2Bmc1.21.1.jar",
-      "sha512": "1b82685ab6d80dca98dd37b70ebfb45c81643c070d7c940b167e20932f343b3912ef1d89b84cb6f0c994f387529b7518235765013aa30180e4b022ffcc20d867"
+      "filename": "vexlibs-1.2.36+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.36%2Bmc1.21.1.jar",
+      "sha512": "979bbae3005f375f4539cff03a3444f4a4e3984d00e339df0b3b6c5e5c2abd5cb0579b316c6fec14b01259d1aba16c3c9c4a83e8d8f268bb59c1f5ab04f39b5d"
     }
   ],
   "optionalMods": [
@@ -998,7 +998,7 @@
     "key_key.punchy.triggerable.punchy_sword_inspect_old": "key.keyboard.unknown"
   },
   "changelog": {
-    "date": "2026-12-09",
-    "text": "Tasti puliti: ogni tasto fa una cosa sola. C fa lo zoom, X apre il menu delle emote. Entri nel server più in fretta: le texture del server restano caricate."
+    "date": "2026-12-10",
+    "text": "Taglie dei Pokémon: il riepilogo e lo scanner del Pokédex mostrano otto misure, da XXS a XXXL."
   }
 }
