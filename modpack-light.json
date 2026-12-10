@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.3.5",
+  "modpackVersion": "2.4.0",
   "mods": [
     {
       "id": "accessories",
@@ -173,6 +173,12 @@
       "filename": "ranked_hub-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/ranked_hub-1.0.0.jar",
       "sha512": "cf991b05172beb382e5fa3282c23bdc1b486f3797c587614eb31777578787d5e43c582c7f19e2fe2f65fd7c43ac35bd25f43457e26633a10542da5dac19dc77d"
+    },
+    {
+      "name": "vexboost",
+      "filename": "vexboost-1.0.0+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexboost-1.0.0%2Bmc1.21.1.jar",
+      "sha512": "1e1d5eb9e6828bced753cdcefedc4fe07bf7110042f95869adbb46e0bb54fb8b2baf729ccd3a6c3abe8c0a9deef9f77cfa2bfb0bf8e2446bceebf92dd0311649"
     },
     {
       "name": "vexlibs",
@@ -899,6 +905,6 @@
   },
   "changelog": {
     "date": "2026-12-10",
-    "text": "Pesca nuova: quando un Pokémon abbocca parte un minigioco, tieni premuto il tasto sinistro o lo spazio per tenere il pesce dentro la barra."
+    "text": "Più FPS con tanti Pokémon: quelli lontani si animano meno spesso e oltre i 64 blocchi non vengono disegnati. Pesca nuova: quando un Pokémon abbocca parte un minigioco, tieni premuto il tasto sinistro o lo spazio per tenere il pesce dentro la barra."
   }
 }

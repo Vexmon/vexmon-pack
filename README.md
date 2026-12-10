@@ -12,7 +12,7 @@ La repo contiene tre manifest JSON, uno per edizione. Il launcher (`vexmon-launc
 
 | | |
 |---|---|
-| Versione | `2.3.5` (`modpackVersion`) |
+| Versione | `2.4.0` (`modpackVersion`) |
 | Minecraft | 1.21.1, Fabric Loader 0.20.1 |
 | Cobblemon nel pack | `1.8.4+1.21.1` (stessa versione del server) |
 | Usato da | launcher 2.x; il `.mrpack` per altri launcher è nelle release di questa repo |
@@ -30,7 +30,7 @@ Interna.
 | `modpack-pro.json` | PRO: shader accesi al primo avvio, distanza 16, animazioni e grafica in più |
 | `files/config/fancymenu/` | Main menu "Vexmon Client", schermata di caricamento, sfondi |
 | `files/yosbr/<edizione>/` | Impostazioni di primo avvio: `options.txt` e config delle mod. YOSBR non sovrascrive le scelte del giocatore |
-| `files/mods/` | Jar non presenti su Modrinth: `vexlibs`, `pokeclash-ui`, `ranked_hub` |
+| `files/mods/` | Jar non presenti su Modrinth: `vexlibs`, `vexboost`, `pokeclash-ui`, `ranked_hub` |
 
 Ogni manifest ha queste chiavi:
 
