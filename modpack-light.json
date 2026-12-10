@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.4.3",
+  "modpackVersion": "2.4.4",
   "mods": [
     {
       "id": "accessories",
@@ -182,9 +182,9 @@
     },
     {
       "name": "vexlibs",
-      "filename": "vexlibs-1.2.41+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.41%2Bmc1.21.1.jar",
-      "sha512": "86e201f3fc09e1d464f496e08b22473378d6c75a69b8864094f42e434fad009b1f7ee33944893c292fbd6837ec2a9d65683dfbd536f1da40462d50f2433d3040"
+      "filename": "vexlibs-1.2.43+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.43%2Bmc1.21.1.jar",
+      "sha512": "c5454f4005ddf1a4bb25f3860d0bfd558bb085ac3aba659fa795f8b94412fb09062307f7ce39f0ae9c7fed4d54d4fce26da19be8b5c3dba6ef8a6e2231431734"
     }
   ],
   "optionalMods": [
@@ -913,6 +913,6 @@
   },
   "changelog": {
     "date": "2026-12-10",
-    "text": "Nuovo tasto G: apre il PokePad senza tenerlo in mano. I gruppi della chat vocale non sono più su G: aprili dal menu della chat vocale (V). Puoi cambiare i tasti in Opzioni, Controlli. Più FPS con tanti Pokémon: quelli lontani si animano meno spesso e oltre i 64 blocchi non vengono disegnati. Pesca: quando un Pokémon abbocca parte un minigioco (tieni premuto il tasto sinistro o lo spazio) e ora vedi quello che stai tirando su, il Pokémon o l'oggetto."
+    "text": "Il + accanto alle Gemme nel PokePad apre lo store. Nuovo tasto G: apre il PokePad senza tenerlo in mano. I gruppi della chat vocale non sono più su G: aprili dal menu della chat vocale (V). Puoi cambiare i tasti in Opzioni, Controlli. Più FPS con tanti Pokémon: quelli lontani si animano meno spesso e oltre i 64 blocchi non vengono disegnati. Pesca: quando un Pokémon abbocca parte un minigioco (tieni premuto il tasto sinistro o lo spazio) e ora vedi quello che stai tirando su, il Pokémon o l'oggetto."
   }
 }
