@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.4.4",
+  "modpackVersion": "2.4.5",
   "mods": [
     {
       "id": "accessories",
@@ -182,9 +182,9 @@
     },
     {
       "name": "vexlibs",
-      "filename": "vexlibs-1.2.43+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.43%2Bmc1.21.1.jar",
-      "sha512": "c5454f4005ddf1a4bb25f3860d0bfd558bb085ac3aba659fa795f8b94412fb09062307f7ce39f0ae9c7fed4d54d4fce26da19be8b5c3dba6ef8a6e2231431734"
+      "filename": "vexlibs-1.2.44+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.44%2Bmc1.21.1.jar",
+      "sha512": "91d63d6d6157ed802433f6a2f116f6174cb4bb242d308adf32059808e267a83176ecf261bfca64efd9adb1420129e8bd42dcdf4a778d92cdb1a4d0029a1749d3"
     }
   ],
   "optionalMods": [
@@ -912,7 +912,7 @@
     "key_key.customgui.open_pokepad": "key.keyboard.g"
   },
   "changelog": {
-    "date": "2026-12-10",
-    "text": "Il + accanto alle Gemme nel PokePad apre lo store. Nuovo tasto G: apre il PokePad senza tenerlo in mano. I gruppi della chat vocale non sono più su G: aprili dal menu della chat vocale (V). Puoi cambiare i tasti in Opzioni, Controlli. Più FPS con tanti Pokémon: quelli lontani si animano meno spesso e oltre i 64 blocchi non vengono disegnati. Pesca: quando un Pokémon abbocca parte un minigioco (tieni premuto il tasto sinistro o lo spazio) e ora vedi quello che stai tirando su, il Pokémon o l'oggetto."
+    "date": "2026-12-11",
+    "text": "Nuova app Carte nel PokePad: apri le buste e guarda le carte girare. Il + accanto alle Gemme nel PokePad apre lo store. Nuovo tasto G: apre il PokePad senza tenerlo in mano. I gruppi della chat vocale non sono più su G: aprili dal menu della chat vocale (V). Puoi cambiare i tasti in Opzioni, Controlli. Più FPS con tanti Pokémon: quelli lontani si animano meno spesso e oltre i 64 blocchi non vengono disegnati. Pesca: quando un Pokémon abbocca parte un minigioco (tieni premuto il tasto sinistro o lo spazio) e ora vedi quello che stai tirando su, il Pokémon o l'oggetto."
   }
 }
