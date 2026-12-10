@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.4.1",
+  "modpackVersion": "2.4.2",
   "mods": [
     {
       "id": "accessories",
@@ -224,9 +224,9 @@
     },
     {
       "name": "vexlibs",
-      "filename": "vexlibs-1.2.39+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.39%2Bmc1.21.1.jar",
-      "sha512": "78813b526bdebced7cd650d317c30f1e6f7ab5a438ead6a51fba7016a603002f93aa090e0de47ed4d809c06c7fe03b87716c72308b72729bfecad26c7e8d4165"
+      "filename": "vexlibs-1.2.40+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.40%2Bmc1.21.1.jar",
+      "sha512": "67cff909c466fc789eee1b9fc4cb40318c623fd5b974fbac506f5efa38f3b75237aff2eaf3ec0b0198b11e78fa8a9ce111a37663e91dd49a4db7f643119e8bfe"
     }
   ],
   "optionalMods": [
@@ -1126,6 +1126,6 @@
   },
   "changelog": {
     "date": "2026-12-10",
-    "text": "Più FPS con tanti Pokémon: quelli lontani si animano meno spesso e oltre i 64 blocchi non vengono disegnati. Pesca nuova: quando un Pokémon abbocca parte un minigioco, tieni premuto il tasto sinistro o lo spazio per tenere il pesce dentro la barra."
+    "text": "Più FPS con tanti Pokémon: quelli lontani si animano meno spesso e oltre i 64 blocchi non vengono disegnati. Pesca: quando un Pokémon abbocca parte un minigioco (tieni premuto il tasto sinistro o lo spazio) e ora vedi quello che stai tirando su, il Pokémon o l'oggetto."
   }
 }

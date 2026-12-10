@@ -12,7 +12,7 @@ La repo contiene tre manifest JSON, uno per edizione. Il launcher (`vexmon-launc
 
 | | |
 |---|---|
-| Versione | `2.4.1` (`modpackVersion`) |
+| Versione | `2.4.2` (`modpackVersion`) |
 | Minecraft | 1.21.1, Fabric Loader 0.20.1 |
 | Cobblemon nel pack | `1.8.4+1.21.1` (stessa versione del server) |
 | Usato da | launcher 2.x; il `.mrpack` per altri launcher è nelle release di questa repo |
