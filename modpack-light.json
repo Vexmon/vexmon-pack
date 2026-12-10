@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.3.4",
+  "modpackVersion": "2.3.5",
   "mods": [
     {
       "id": "accessories",
@@ -176,9 +176,9 @@
     },
     {
       "name": "vexlibs",
-      "filename": "vexlibs-1.2.38+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.38%2Bmc1.21.1.jar",
-      "sha512": "98a6e040727e5a105738ea4f87068a97ff2f498dfe54842ed1c44de1d4657d6ff29fde9c803eb27ef6c2ea8693b23b8cd167cc9f019c37c1dce2a625c61d7092"
+      "filename": "vexlibs-1.2.39+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.39%2Bmc1.21.1.jar",
+      "sha512": "78813b526bdebced7cd650d317c30f1e6f7ab5a438ead6a51fba7016a603002f93aa090e0de47ed4d809c06c7fe03b87716c72308b72729bfecad26c7e8d4165"
     }
   ],
   "optionalMods": [
@@ -899,6 +899,6 @@
   },
   "changelog": {
     "date": "2026-12-10",
-    "text": "Taglie dei Pokémon: il riepilogo e lo scanner del Pokédex mostrano otto misure, da XXS a XXXL. I Pokémon più grandi arrivano al doppio della taglia normale."
+    "text": "Pesca nuova: quando un Pokémon abbocca parte un minigioco, tieni premuto il tasto sinistro o lo spazio per tenere il pesce dentro la barra."
   }
 }
