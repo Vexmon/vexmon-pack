@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.4.0",
+  "modpackVersion": "2.4.1",
   "mods": [
     {
       "id": "accessories",
@@ -855,7 +855,7 @@
     {
       "path": "config/yosbr/options.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/yosbr/light/options.txt",
-      "sha512": "cd14d33de0b2f6b376cec72a075b0a2dc25ed9b66cec855be1b7ae3582929cad5b3427e82a3ac4c93062438ef1450dc470571af433a3fc35027788a39900b289",
+      "sha512": "fe5e5eab1e9e372077984fc5ca9fe6ae6ec9e915e145d72dd1248eff5025f950a9eda1b1da2dc838615c5c5f374970496a47929822741fedee0d5bfe20916872",
       "updatable": true
     },
     {
@@ -874,6 +874,12 @@
       "path": "config/yosbr/config/sodium-options.json",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/yosbr/light/config/sodium-options.json",
       "sha512": "0a9dcac3676503b65cbf8ce3f05b98f7e22aa38b060ad806384454edd42f8da16df4dc6964264858e27c5aa0f529f758534ee4260b76858d98baf451c9fdae48",
+      "updatable": true
+    },
+    {
+      "path": "config/yosbr/config/xaerohud.txt",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/yosbr/light/config/xaerohud.txt",
+      "sha512": "71c974c7d4bcc76348a8aa82af1a018e25cb60b57f7aa0bab8ba8c415f9f9592ddbbd38119f2b6aef640b36ad06345fcdb4a0f653521ea2a74fdff98463cb764",
       "updatable": true
     },
     {

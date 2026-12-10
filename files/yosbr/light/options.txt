@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:false
-resourcePacks:["fabric","file/E19 Cobblemon Minimap Icons.zip"]
+resourcePacks:["fabric","punchy:punchy","file/E19 Cobblemon Minimap Icons.zip"]
 incompatibleResourcePacks:[]
 lastServer:play.vexmon.it
 lang:it_it
