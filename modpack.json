@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.3.3",
+  "modpackVersion": "2.3.4",
   "mods": [
     {
       "id": "accessories",
@@ -183,9 +183,9 @@
     },
     {
       "name": "vexlibs",
-      "filename": "vexlibs-1.2.37+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.37%2Bmc1.21.1.jar",
-      "sha512": "93460daafe49c5549bce5a16e3bd6b0b36e6e63c2b80fb7cd159f86ebb5bd67695919eaf5f05f66c6cf4439c5ae39bad1e12534a3ab60c5dccdc5194edefeabd"
+      "filename": "vexlibs-1.2.38+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.38%2Bmc1.21.1.jar",
+      "sha512": "98a6e040727e5a105738ea4f87068a97ff2f498dfe54842ed1c44de1d4657d6ff29fde9c803eb27ef6c2ea8693b23b8cd167cc9f019c37c1dce2a625c61d7092"
     }
   ],
   "optionalMods": [
@@ -999,6 +999,6 @@
   },
   "changelog": {
     "date": "2026-12-10",
-    "text": "Taglie dei Pokémon: il riepilogo e lo scanner del Pokédex mostrano otto misure, da XXS a XXXL."
+    "text": "Taglie dei Pokémon: il riepilogo e lo scanner del Pokédex mostrano otto misure, da XXS a XXXL. I Pokémon più grandi arrivano al doppio della taglia normale."
   }
 }
