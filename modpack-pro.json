@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.4.6",
+  "modpackVersion": "2.4.7",
   "mods": [
     {
       "id": "accessories",
@@ -224,9 +224,9 @@
     },
     {
       "name": "vexlibs",
-      "filename": "vexlibs-1.2.44+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.44%2Bmc1.21.1.jar",
-      "sha512": "91d63d6d6157ed802433f6a2f116f6174cb4bb242d308adf32059808e267a83176ecf261bfca64efd9adb1420129e8bd42dcdf4a778d92cdb1a4d0029a1749d3"
+      "filename": "vexlibs-1.2.45+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.45%2Bmc1.21.1.jar",
+      "sha512": "94cfca5b1e39cc648c3762d1ca118123885e920417af119af804bc9b5176424f36fbbf96860a69c11a457bd9af73814a657b6c00f7093579e706894f29514c0e"
     }
   ],
   "optionalMods": [
@@ -1128,6 +1128,6 @@
   },
   "changelog": {
     "date": "2026-12-11",
-    "text": "Corretti i modelli sbagliati (pokestop, Rotom e bici del PokePad) dopo un aggiornamento delle texture del server. Nuova app Carte nel PokePad: apri le buste e guarda le carte girare. Il + accanto alle Gemme nel PokePad apre lo store. Nuovo tasto G: apre il PokePad senza tenerlo in mano. I gruppi della chat vocale non sono più su G: aprili dal menu della chat vocale (V). Puoi cambiare i tasti in Opzioni, Controlli. Più FPS con tanti Pokémon: quelli lontani si animano meno spesso e oltre i 64 blocchi non vengono disegnati. Pesca: quando un Pokémon abbocca parte un minigioco (tieni premuto il tasto sinistro o lo spazio) e ora vedi quello che stai tirando su, il Pokémon o l'oggetto."
+    "text": "Stella viola per i VexShiny nel PC e nel riepilogo Pokémon. Corretti i modelli sbagliati (pokestop, Rotom e bici del PokePad) dopo un aggiornamento delle texture del server. Nuova app Carte nel PokePad: apri le buste e guarda le carte girare. Il + accanto alle Gemme nel PokePad apre lo store. Nuovo tasto G: apre il PokePad senza tenerlo in mano. I gruppi della chat vocale non sono più su G: aprili dal menu della chat vocale (V). Puoi cambiare i tasti in Opzioni, Controlli. Più FPS con tanti Pokémon: quelli lontani si animano meno spesso e oltre i 64 blocchi non vengono disegnati. Pesca: quando un Pokémon abbocca parte un minigioco (tieni premuto il tasto sinistro o lo spazio) e ora vedi quello che stai tirando su, il Pokémon o l'oggetto."
   }
 }
