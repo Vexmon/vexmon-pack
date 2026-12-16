@@ -189,9 +189,9 @@
     },
     {
       "name": "vexlibs",
-      "filename": "vexlibs-1.2.50+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.50%2Bmc1.21.1.jar",
-      "sha512": "111b5ca95ee96179aab44f7ea0c0fcd00d9ac70058fc5271b39228adaa482275d68eb95301722d35efb6bcbc75ed7a5b43924e2e1b829ddc438ad8e19b2dc55c"
+      "filename": "vexlibs-1.2.51+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.51%2Bmc1.21.1.jar",
+      "sha512": "26f9ea6bdb84314a2946e8077a3a29bb8bb435ff3fcd667ab9a78719c18dbf0cf870bed5b61faece53d75b66eee9ace7b121e48fa46906e7a84c425c03552d16"
     }
   ],
   "optionalMods": [
