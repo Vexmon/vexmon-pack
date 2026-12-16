@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.4.10",
+  "modpackVersion": "2.4.11",
   "mods": [
     {
       "id": "accessories",
@@ -189,9 +189,9 @@
     },
     {
       "name": "vexlibs",
-      "filename": "vexlibs-1.2.49+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.49%2Bmc1.21.1.jar",
-      "sha512": "a2d82652d427fcb15038b8e2f4a907ef6b4f1c429cac4bc576c1959771e425000b34590c20e8ecb836a202a236c7ffe8e81a8b4c9cb8294f19119c13d9aa3d1f"
+      "filename": "vexlibs-1.2.50+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexlibs-1.2.50%2Bmc1.21.1.jar",
+      "sha512": "111b5ca95ee96179aab44f7ea0c0fcd00d9ac70058fc5271b39228adaa482275d68eb95301722d35efb6bcbc75ed7a5b43924e2e1b829ddc438ad8e19b2dc55c"
     }
   ],
   "optionalMods": [
