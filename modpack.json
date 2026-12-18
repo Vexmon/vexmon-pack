@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.4.16",
+  "modpackVersion": "2.4.17",
   "mods": [
     {
       "id": "accessories",
@@ -183,9 +183,9 @@
     },
     {
       "name": "vexboost",
-      "filename": "vexboost-1.0.0+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexboost-1.0.0%2Bmc1.21.1.jar",
-      "sha512": "1e1d5eb9e6828bced753cdcefedc4fe07bf7110042f95869adbb46e0bb54fb8b2baf729ccd3a6c3abe8c0a9deef9f77cfa2bfb0bf8e2446bceebf92dd0311649"
+      "filename": "vexboost-1.1.0+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexboost-1.1.0%2Bmc1.21.1.jar",
+      "sha512": "cc66c9fcd9e0704e3ebd440ad872b3eaaeb40fcfef9bf29d330e10b207b169d8382d9dee37f66aac921810a0195be53d7b197ff6ff42d827cc4db9731f252943"
     },
     {
       "name": "vexlibs",
@@ -1025,6 +1025,6 @@
   },
   "changelog": {
     "date": "2026-12-18",
-    "text": "Nel menu principale c'è un tasto X in alto a destra: chiude il gioco, anche a schermo intero."
+    "text": "Il tasto V torna solo alla chat vocale: Punchy! Moves non lo usa più. Sistemati anche altri tasti doppi delle emote (C, G, H, J)."
   }
 }
