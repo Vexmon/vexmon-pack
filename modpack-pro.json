@@ -941,25 +941,25 @@
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_1.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_main_menu_1.txt",
-      "sha512": "3153b2cce1db1174a0dfbfde2276410c6588c876bf9dc8ab56f770ba11020a9946f38efeb0ed34fc43bb71deca80c8c8c789bbaa3843f0c8de5ebb1e0493c523",
+      "sha512": "42f03bb590a33d4d229292cd7ea4191d451dede32a89b6b5bcb30443d336838a3cb1753b96f31e8f0c72dd1f1101d2996032f88cd7e09316ddb39986fbaa573b",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_2.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_main_menu_2.txt",
-      "sha512": "d92ff1456c94a59941ca72d8a1d18d84681e413a59ec266431bccc1cc7e5edb172d9a8b1f6f9795f589194789722182896478b9e4ea9478278e028e6298aac29",
+      "sha512": "3024ed3e182a6e88434c9c5db6a439c241b65d5a118df295a3dc09b74e9fd494516ec13053f4b7ed956c55fb53d8f45edfdf7318295e4d25f8e17f15732bc5f7",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_3.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_main_menu_3.txt",
-      "sha512": "891a690d4cd34608a08fea9413ec653efefd6351f0578028b38db2416bd73aa71d6d198230d6c0152bbe325cc81f8f03bf25dc7b89e8c46dac9a57593db1dcd8",
+      "sha512": "4ef435684a59ce525ff6f087cadabc688b8e009e3f85e01844e27cb0a75880d620e8337e3c8e06a67934138ca488c96ce85d8c2340307e8ca155f4b4f9a1487a",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_4.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_main_menu_4.txt",
-      "sha512": "f4e5db003db933bf6f9d850fcac262bd96dae87640997c1a030f0f5ef13a25743045967f695c6464e39d2737822903ca2898f6b4771aad745ede641b911f45a3",
+      "sha512": "dc319795a66ad4efb31b5226470fa6e172e727ea225342a56a74d6cefbb3feb3d13c6ab946ce47f34dd021d3c7542d4f5b1fbd8a2d31919bb72ef1e8d3783b62",
       "updatable": true
     },
     {
