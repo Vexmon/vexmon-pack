@@ -434,7 +434,7 @@ element {
 
 element {
   button_element_executable_block_identifier = 4117552c-905e-41c2-996e-c39d7e564c7f-1796500000000
-  [executable_action_instance:e5e7dfb1-652b-42c4-89c2-de757b9030b9-1796500000000][action_type:openlink] = https://store.vexmon.it
+  [executable_action_instance:e5e7dfb1-652b-42c4-89c2-de757b9030b9-1796500000000][action_type:openlink] = https://vexmon.it/store
   [executable_block:4117552c-905e-41c2-996e-c39d7e564c7f-1796500000000][type:generic] = [executables:e5e7dfb1-652b-42c4-89c2-de757b9030b9-1796500000000;]
   backgroundnormal = [source:local]/config/fancymenu/assets/vexmon/menu/store_0.png
   backgroundhovered = [source:local]/config/fancymenu/assets/vexmon/menu/store_1.png
