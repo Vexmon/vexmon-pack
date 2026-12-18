@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.4.15",
+  "modpackVersion": "2.4.16",
   "mods": [
     {
       "id": "accessories",
@@ -777,6 +777,18 @@
       "updatable": true
     },
     {
+      "path": "config/fancymenu/assets/vexmon/menu/esci_0.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/esci_0.png",
+      "sha512": "64d75f98bdce0a51b163e8408ba02db7b5b950c2ac7c18f5619dd02a6c3983a310edf9fb32ebdfa054a8a7ebec52bf2a38ad7662044a4ed0bd8d760aa5861107",
+      "updatable": true
+    },
+    {
+      "path": "config/fancymenu/assets/vexmon/menu/esci_1.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/esci_1.png",
+      "sha512": "d450cdbcfbcc0d6853408b0b8265637cc5509d99744dd80c4a79c4527cf013c27def380b1f15ae3b871ade5746e1e3f03ff088933ba5e6e3141f33d2a799f477",
+      "updatable": true
+    },
+    {
       "path": "config/fancymenu/assets/vexmon/menu/emblema.png",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/emblema.png",
       "sha512": "d616053c8b36f484343d0dd4f6479c18646f0ec7224aac4908597cfa420b13c393bfefe90f6001dc024e3057ee1c7434c21acdb9bce970b1824469310863ce32",
@@ -941,25 +953,25 @@
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_1.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_main_menu_1.txt",
-      "sha512": "42f03bb590a33d4d229292cd7ea4191d451dede32a89b6b5bcb30443d336838a3cb1753b96f31e8f0c72dd1f1101d2996032f88cd7e09316ddb39986fbaa573b",
+      "sha512": "bf79c2f5e499db7090af01d23192968eb4b5550215a46c1a9e7047b0332ca62f6b296ef859bd24155dc8a66f56378a2ff434d8b153a84071e660643f6517c186",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_2.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_main_menu_2.txt",
-      "sha512": "3024ed3e182a6e88434c9c5db6a439c241b65d5a118df295a3dc09b74e9fd494516ec13053f4b7ed956c55fb53d8f45edfdf7318295e4d25f8e17f15732bc5f7",
+      "sha512": "b90103a3eeb413d0a695c4efba13603f1821bc921560b0daa198a90f3d2a0fecaf936453b7c03de22c5fa97bd449cde8d2eb7652b794039696613161a6f59cc3",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_3.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_main_menu_3.txt",
-      "sha512": "4ef435684a59ce525ff6f087cadabc688b8e009e3f85e01844e27cb0a75880d620e8337e3c8e06a67934138ca488c96ce85d8c2340307e8ca155f4b4f9a1487a",
+      "sha512": "88dc3a6cc04566070324d24c0889d0cbe05c9d559ac53fe98fc30df7144891a4fb0f7d1b17a552f4be50b47ec147b5fed76d482c0186f70765617e7c522c3b5a",
       "updatable": true
     },
     {
       "path": "config/fancymenu/customization/vexmon_main_menu_4.txt",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/customization/vexmon_main_menu_4.txt",
-      "sha512": "dc319795a66ad4efb31b5226470fa6e172e727ea225342a56a74d6cefbb3feb3d13c6ab946ce47f34dd021d3c7542d4f5b1fbd8a2d31919bb72ef1e8d3783b62",
+      "sha512": "9c8d87614d31408a6fe4bdc67a44a6b168ecba0c28a5e5c8c61c5c2cbded8e1a8d5f99273c10e80f324e96e739e409b6e0746de2908f194c0e4eb6bd20275469",
       "updatable": true
     },
     {
@@ -1127,7 +1139,7 @@
     "key_key.customgui.open_pokepad": "key.keyboard.g"
   },
   "changelog": {
-    "date": "2026-12-11",
-    "text": "Stella viola per i VexShiny nel PC e nel riepilogo Pokémon. Corretti i modelli sbagliati (pokestop, Rotom e bici del PokePad) dopo un aggiornamento delle texture del server. Nuova app Carte nel PokePad: apri le buste e guarda le carte girare. Il + accanto alle Gemme nel PokePad apre lo store. Nuovo tasto G: apre il PokePad senza tenerlo in mano. I gruppi della chat vocale non sono più su G: aprili dal menu della chat vocale (V). Puoi cambiare i tasti in Opzioni, Controlli. Più FPS con tanti Pokémon: quelli lontani si animano meno spesso e oltre i 64 blocchi non vengono disegnati. Pesca: quando un Pokémon abbocca parte un minigioco (tieni premuto il tasto sinistro o lo spazio) e ora vedi quello che stai tirando su, il Pokémon o l'oggetto."
+    "date": "2026-12-18",
+    "text": "Nel menu principale c'è un tasto X in alto a destra: chiude il gioco, anche a schermo intero."
   }
 }
