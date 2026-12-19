@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.4.18",
+  "modpackVersion": "2.4.19",
   "mods": [
     {
       "id": "accessories",
@@ -1171,7 +1171,8 @@
         "set": {
           "minimap_terrain_slopes": "2",
           "minimap_terrain_depth": "true"
-        }
+        },
+        "alsoExisting": true
       },
       "config/subtle_effects/environment.toml": {
         "format": "properties",
@@ -1180,12 +1181,13 @@
           "mushroomSporeDensity": "0.5",
           "pollenDensity": "0.75",
           "sculkDustDensity": "0.25"
-        }
+        },
+        "alsoExisting": true
       }
     }
   },
   "changelog": {
     "date": "2026-12-19",
-    "text": "Più FPS allo spawn e nelle zone costruite. Cambiando edizione (Leggera, Normale, Pro) ora cambiano anche le impostazioni grafiche."
+    "text": "Più FPS allo spawn e nelle zone costruite. Cambiando edizione (Leggera, Normale, Pro) ora cambiano anche le impostazioni grafiche; effetti e minimappa si adattano all'edizione già al prossimo avvio."
   }
 }
