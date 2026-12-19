@@ -2,7 +2,7 @@ version:3955
 ao:true
 biomeBlendRadius:0
 enableVsync:true
-entityDistanceScaling:1.0
+entityDistanceScaling:0.75
 entityShadows:false
 forceUnicodeFont:false
 japaneseGlyphVariants:false

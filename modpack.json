@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.4.17",
+  "modpackVersion": "2.4.18",
   "mods": [
     {
       "id": "accessories",
@@ -142,13 +142,6 @@
       "sha512": "fc13d3a5c048dbaab86318edaf8b6c6b46ef9f1d367e8f063d19f5a9b0da66c5ae419d92c8c4608edc89a01eb44d91ffcf017fea73f39b222cbd85e82f70a233"
     },
     {
-      "id": "resourcepackcached",
-      "name": "ResourcePackCached",
-      "filename": "rpc-1.3.0-vexmon.1+1.20.3-1.21.11-fabric.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/rpc-1.3.0-vexmon.1%2B1.20.3-1.21.11-fabric.jar",
-      "sha512": "31ac92e4704d01bb9ed756a46bcb20635d4c8ac6845a6cb4ea71e060572019efd532d327b9ee6a93aa9dbc621009fdda8526a6f253511060b3f369628c4f3642"
-    },
-    {
       "id": "simple-voice-chat",
       "name": "Simple Voice Chat",
       "filename": "voicechat-fabric-1.21.1-2.6.22.jar",
@@ -182,10 +175,17 @@
       "sha512": "cf991b05172beb382e5fa3282c23bdc1b486f3797c587614eb31777578787d5e43c582c7f19e2fe2f65fd7c43ac35bd25f43457e26633a10542da5dac19dc77d"
     },
     {
+      "id": "resourcepackcached",
+      "name": "ResourcePackCached",
+      "filename": "rpc-1.3.0-vexmon.1+1.20.3-1.21.11-fabric.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/rpc-1.3.0-vexmon.1%2B1.20.3-1.21.11-fabric.jar",
+      "sha512": "31ac92e4704d01bb9ed756a46bcb20635d4c8ac6845a6cb4ea71e060572019efd532d327b9ee6a93aa9dbc621009fdda8526a6f253511060b3f369628c4f3642"
+    },
+    {
       "name": "vexboost",
-      "filename": "vexboost-1.1.0+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexboost-1.1.0%2Bmc1.21.1.jar",
-      "sha512": "cc66c9fcd9e0704e3ebd440ad872b3eaaeb40fcfef9bf29d330e10b207b169d8382d9dee37f66aac921810a0195be53d7b197ff6ff42d827cc4db9731f252943"
+      "filename": "vexboost-1.2.0+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexboost-1.2.0%2Bmc1.21.1.jar",
+      "sha512": "04ad9149c4085e33bedb53b790b3fb1d02c3d02a9449ca40feafd7bafa55073c11bc0d61caef92cafb77a9366111ffc06ff73c31b60bf7cc79cc1557c907e57f"
     },
     {
       "name": "vexlibs",
@@ -333,6 +333,16 @@
       "sha512": "e8413fd306d34743aeadaf50d4d9e7381237653b718caf6fe1536c45b38150f06ac8d5fe847ca46f8158775cb5c0f6f9f496d46c19141c99c2b0c844d1a8ed04",
       "enabledByDefault": true,
       "description": "Meno lag con tanti giocatori vicini",
+      "category": "Prestazioni"
+    },
+    {
+      "id": "ebe",
+      "name": "Enhanced Block Entities",
+      "filename": "enhancedblockentities-0.10.2+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/OVuFYfre/versions/HBZAPs3u/enhancedblockentities-0.10.2%2B1.21.jar",
+      "sha512": "60e01db603fcf1392c0cd5c3ce742e568f7d445d83fe60828b21f546e7d29fb6947231f22d28e29b07f4bdcb767b6dc2a2398b4decea665ecba1166690a44d49",
+      "enabledByDefault": true,
+      "description": "Bauli, cartelli e letti più leggeri",
       "category": "Prestazioni"
     },
     {
@@ -662,6 +672,12 @@
       "updatable": true
     },
     {
+      "path": "config/fancymenu/assets/vexmon/menu/emblema.png",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/emblema.png",
+      "sha512": "d616053c8b36f484343d0dd4f6479c18646f0ec7224aac4908597cfa420b13c393bfefe90f6001dc024e3057ee1c7434c21acdb9bce970b1824469310863ce32",
+      "updatable": true
+    },
+    {
       "path": "config/fancymenu/assets/vexmon/menu/esci_0.png",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/esci_0.png",
       "sha512": "64d75f98bdce0a51b163e8408ba02db7b5b950c2ac7c18f5619dd02a6c3983a310edf9fb32ebdfa054a8a7ebec52bf2a38ad7662044a4ed0bd8d760aa5861107",
@@ -671,12 +687,6 @@
       "path": "config/fancymenu/assets/vexmon/menu/esci_1.png",
       "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/esci_1.png",
       "sha512": "d450cdbcfbcc0d6853408b0b8265637cc5509d99744dd80c4a79c4527cf013c27def380b1f15ae3b871ade5746e1e3f03ff088933ba5e6e3141f33d2a799f477",
-      "updatable": true
-    },
-    {
-      "path": "config/fancymenu/assets/vexmon/menu/emblema.png",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/config/fancymenu/assets/vexmon/menu/emblema.png",
-      "sha512": "d616053c8b36f484343d0dd4f6479c18646f0ec7224aac4908597cfa420b13c393bfefe90f6001dc024e3057ee1c7434c21acdb9bce970b1824469310863ce32",
       "updatable": true
     },
     {
@@ -1023,8 +1033,44 @@
     "key_key.voice_chat_group": "key.keyboard.unknown",
     "key_key.customgui.open_pokepad": "key.keyboard.g"
   },
+  "editionSettings": {
+    "options": {
+      "renderDistance": "12",
+      "simulationDistance": "8",
+      "graphicsMode": "1",
+      "particles": "0",
+      "biomeBlendRadius": "2",
+      "maxFps": "120",
+      "entityShadows": "false",
+      "entityDistanceScaling": "1.0"
+    },
+    "files": {
+      "config/iris.properties": {
+        "format": "properties",
+        "set": {
+          "enableShaders": "false"
+        }
+      },
+      "config/xaero/minimap/profiles/default.cfg": {
+        "format": "properties",
+        "set": {
+          "minimap_terrain_slopes": "2",
+          "minimap_terrain_depth": "true"
+        }
+      },
+      "config/subtle_effects/environment.toml": {
+        "format": "properties",
+        "set": {
+          "firefliesEnabled": "false",
+          "mushroomSporeDensity": "0.25",
+          "pollenDensity": "0.35",
+          "sculkDustDensity": "0.1"
+        }
+      }
+    }
+  },
   "changelog": {
-    "date": "2026-12-18",
-    "text": "Il tasto V torna solo alla chat vocale: Punchy! Moves non lo usa più. Sistemati anche altri tasti doppi delle emote (C, G, H, J)."
+    "date": "2026-12-19",
+    "text": "Più FPS allo spawn e nelle zone costruite. Cambiando edizione (Leggera, Normale, Pro) ora cambiano anche le impostazioni grafiche."
   }
 }
