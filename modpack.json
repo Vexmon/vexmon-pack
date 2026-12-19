@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "2.4.19",
+  "modpackVersion": "2.4.20",
   "mods": [
     {
       "id": "accessories",
@@ -183,9 +183,9 @@
     },
     {
       "name": "vexboost",
-      "filename": "vexboost-1.2.0+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexboost-1.2.0%2Bmc1.21.1.jar",
-      "sha512": "04ad9149c4085e33bedb53b790b3fb1d02c3d02a9449ca40feafd7bafa55073c11bc0d61caef92cafb77a9366111ffc06ff73c31b60bf7cc79cc1557c907e57f"
+      "filename": "vexboost-1.3.0+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Vexmon/vexmon-pack/main/files/mods/vexboost-1.3.0%2Bmc1.21.1.jar",
+      "sha512": "2372aa3f049a40b7e306919b65aaa058c46dd370ea160a15b129e3cc3235663c3ac83a2f619a3d9a4e5aba4eedceb83cf7023491f60019e97e20cb503378716b"
     },
     {
       "name": "vexlibs",
@@ -1071,8 +1071,9 @@
       }
     }
   },
+  "xaeroLevelId": -1495279769,
   "changelog": {
     "date": "2026-12-19",
-    "text": "Più FPS allo spawn e nelle zone costruite. Cambiando edizione (Leggera, Normale, Pro) ora cambiano anche le impostazioni grafiche; effetti e minimappa si adattano all'edizione già al prossimo avvio."
+    "text": "Più FPS con la squadra di Pokémon a schermo. La minimappa della nuova season è separata da quella vecchia e i tuoi waypoint vengono con te."
   }
 }
